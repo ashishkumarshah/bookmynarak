@@ -55,8 +55,9 @@ into single `sampratapana` + footnote in `data/hells.json`. Vaitarani is hell #2
 Rules:
 
 - `severity: red` ⇒ `playful_en` + `playful_hinglish` MUST be `""` (scholarly,
-  quoting the book as-is — no jokes). Validator enforces. Red renders inline
-  with the rest (canon + `why` + verses), never joked.
+  quoting the book as-is — no jokes) and `examples[1..2]` MUST be plain, no
+  jokes. Validator enforces. Red renders in the same card layout as the rest
+  (question line + e.g. examples), never joked.
 - `severity: yellow` ⇒ renders with ⚠️ gate. Joke targets *your petty act*,
   never victim/disabled/god (see `COPY.md` B4).
 - `scholar_note` (ch05 rebirth animal/disease) is **never ticket output** in MVP

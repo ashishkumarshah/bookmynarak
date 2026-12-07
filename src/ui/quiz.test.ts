@@ -54,12 +54,14 @@ describe('quiz', () => {
     expect(app().textContent).toMatch(/1 paap →/);
   });
 
-  it('search narrows; grave entries render inline, no separate explorer', async () => {
+  it('search narrows; grave entries share the same layout, no separate explorer', async () => {
     await renderQuiz(app());
-    // grave scriptural entries are combined with the rest — scholarly inline, no jokes
+    // grave scriptural entries share the same card layout — canon + plain e.g. examples, no jokes
     expect(app().querySelector('details')).toBeNull();
     expect(app().textContent).toMatch(/slays a Brahmin/);
-    expect(app().textContent).toMatch(/Solemn entry/);
+    expect(app().querySelectorAll('section label.card .bmn-examples').length).toBe(15);
+    expect(app().textContent).toMatch(/e\.g\./);
+    expect(app().textContent).not.toMatch(/Solemn entry/);
     const search = app().querySelector('input[type="search"]') as HTMLInputElement;
     search.value = 'jhooth';
     search.dispatchEvent(new Event('input', { bubbles: true }));

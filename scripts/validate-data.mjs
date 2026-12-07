@@ -84,18 +84,14 @@ function checkSins(sins, hellIds, where) {
     if (typeof s.why !== 'string' || s.why.length === 0 || s.why.length > 140)
       fail(`${w} (${s.id}): why must be 1..140 chars (got ${(s.why || '').length})`);
     // Everyday examples replace scholarly why in quiz + ticket UI (user ask).
-    // Non-red must carry 1–2 short examples; red scholarly stays as-is (no examples, no jokes).
-    if (s.severity === 'red') {
-      if (s.examples !== undefined) fail(`${w} (${s.id}): red scholarly must not have examples`);
-    } else {
-      if (!Array.isArray(s.examples) || s.examples.length < 1 || s.examples.length > 2)
-        fail(`${w} (${s.id}): non-red needs examples[1..2] (got ${JSON.stringify(s.examples)?.slice(0, 60)})`);
-      else
-        for (const ex of s.examples) {
-          if (typeof ex !== 'string' || ex.length === 0 || ex.length > 80)
-            fail(`${w} (${s.id}): example must be 1..80 chars (got "${String(ex).slice(0, 60)}")`);
-        }
-    }
+    // All 90 carry 1–2 short examples; red grave entries keep them plain, no jokes.
+    if (!Array.isArray(s.examples) || s.examples.length < 1 || s.examples.length > 2)
+      fail(`${w} (${s.id}): needs examples[1..2] (got ${JSON.stringify(s.examples)?.slice(0, 60)})`);
+    else
+      for (const ex of s.examples) {
+        if (typeof ex !== 'string' || ex.length === 0 || ex.length > 80)
+          fail(`${w} (${s.id}): example must be 1..80 chars (got "${String(ex).slice(0, 60)}")`);
+      }
     if (typeof s.playful_hinglish !== 'string' || s.playful_hinglish.length > 60)
       fail(`${w} (${s.id}): playful_hinglish must be ≤60ch`);
     if (s.severity === 'red' && (s.playful_en !== '' || s.playful_hinglish !== ''))

@@ -14,7 +14,11 @@
       "gambhir"
     ],
     "severity": "red",
-    "why": "Cow-slaying goes on the Way of Yama (ch04:5). Solemn entry, no jokes."
+    "why": "Cow-slaying goes on the Way of Yama (ch04:5). Solemn entry, no jokes.",
+    "examples": [
+      "Gau ki hatya karna",
+      "Gau ko ghaatak chot pahunchana"
+    ]
   },
   {
     "id": "repay-debt-no",
