@@ -35,4 +35,9 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 }
 @media print {
   nav, .no-print { display: none !important; }
+  @page { size: A5; margin: 10mm; }
+  body { background: #fff; color: #000; }
+  #app { max-width: 100%; }
+  .card { break-inside: avoid; border: 1px solid #000; background: #fff; }
+  svg { image-rendering: crisp-edges; }
 }
