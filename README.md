@@ -43,3 +43,11 @@ Sin/hell content derives from `GarudaPurana/` (1911 Wood/Subrahmanyam translatio
 - `data/` — `hells.json` (21 incl Vaitarani), `sins.json` (70-90, full deck)
 - `fixtures/` — 10-sin + 3-hell samples so C/D build without full copy
 - `GarudaPurana/` — scripture source (untouched)
+
+### ADR: QR library (`qrcode-generator`)
+
+Tiny, no deps, EC-level control, ships TS types, vendored via npm (offline,
+no CDN). Rejected: `qrcodejs` forks (no EC control, bad HiDPI). Swapping libs
+= edit `src/qr/render.ts` only — it takes a final URL string and knows nothing
+about sins/hells. Always lazy-`import()` it (ticket route only) to hold initial
+JS <100KB.
