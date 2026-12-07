@@ -4,9 +4,15 @@
     "canon": "slays a cow",
     "playful_en": "",
     "playful_hinglish": "",
-    "verses": ["ch04:5"],
-    "hells": ["kumbhipaka"],
-    "tags": ["gambhir"],
+    "verses": [
+      "ch04:5"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "gambhir"
+    ],
     "severity": "red",
     "why": "Cow-slaying goes on the Way of Yama (ch04:5). Solemn entry, no jokes."
   },
@@ -15,9 +21,15 @@
     "canon": "does not repay debts",
     "playful_en": "Took money and ghosted?",
     "playful_hinglish": "Paise liye, lautaye nahi?",
-    "verses": ["ch04:7"],
-    "hells": ["tamisra"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:7"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "green",
     "why": "Debt-dodgers walk the Way of Yama (ch04:7). Pay up before the noose."
   },
@@ -26,9 +38,15 @@
     "canon": "takes back what he gave",
     "playful_en": "Gift deke wapas manga?",
     "playful_hinglish": "Gift deke wapas le liya?",
-    "verses": ["ch04:18"],
-    "hells": ["vaitarani"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:18"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "yellow",
     "why": "Gift-takers fall in the Vaitarani river (ch04:18). Daan wapas = dubki."
   },
@@ -37,9 +55,16 @@
     "canon": "bears false witness",
     "playful_en": "Jhoothi gawahi di?",
     "playful_hinglish": "Court me jhooth bola?",
-    "verses": ["ch04:28", "ch05:8"],
-    "hells": ["kumbhipaka"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:28",
+      "ch05:8"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "yellow",
     "why": "False witnesses get beaten at the silk-cotton tree (ch04:28)."
   },
@@ -48,9 +73,15 @@
     "canon": "steals grain",
     "playful_en": "Ration churaya?",
     "playful_hinglish": "Anaaj me haath saaf?",
-    "verses": ["ch05:12"],
-    "hells": ["tamisra"],
-    "tags": ["khana"],
+    "verses": [
+      "ch05:12"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "khana"
+    ],
     "severity": "green",
     "why": "Grain theft is textbook paap (ch05:12). Mess with messing.",
     "scholar_note": "ch05:12 steals grain → locust (rebirth, V2 easter egg)"
@@ -60,9 +91,15 @@
     "canon": "destroys wells and tanks",
     "playful_en": "Left the tap running?",
     "playful_hinglish": "Paani barbaad kiya?",
-    "verses": ["ch04:33"],
-    "hells": ["tamisra"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:33"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "green",
     "why": "Well-destroyers certainly go to hell (ch04:33). Jal hi jeevan hai."
   },
@@ -71,9 +108,15 @@
     "canon": "scolds her husband",
     "playful_en": "Partner pe chillaya?",
     "playful_hinglish": "Ghar me hungama kiya?",
-    "verses": ["ch05:26"],
-    "hells": ["tamisra"],
-    "tags": ["dost"],
+    "verses": [
+      "ch05:26"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
     "why": "Ch05:26 joke entry (user-kept). Quarrels echo in the dark."
   },
@@ -82,9 +125,15 @@
     "canon": "murders a virgin",
     "playful_en": "Innocent ko sataya?",
     "playful_hinglish": "Masoom ko dukh diya?",
-    "verses": ["ch05:3"],
-    "hells": ["kumbhipaka"],
-    "tags": ["gambhir"],
+    "verses": [
+      "ch05:3"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
     "why": "Dark ch05:3 entry, kept with warning. Joke targets the act, never the person."
   },
@@ -93,9 +142,15 @@
     "canon": "betrays friends",
     "playful_en": "Dost ko dhokha diya?",
     "playful_hinglish": "Dost ka bharosa toda?",
-    "verses": ["ch04:50"],
-    "hells": ["vaitarani"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:50"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
     "why": "Friend-betrayers certainly go to hell (ch04:50). Dosti me daga."
   },
@@ -104,9 +159,15 @@
     "canon": "dishonours mother and father",
     "playful_en": "Parents ki baat taali?",
     "playful_hinglish": "Maa-baap ko ignore kiya?",
-    "verses": ["ch04:14"],
-    "hells": ["vaitarani"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:14"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
     "why": "Those who dishonour parents sink in Vaitarani (ch04:14). Call home."
   }
