@@ -28,8 +28,11 @@ describe('quiz', () => {
     // #4 chips layout hook + #5 sticky hook
     expect(app().querySelector('.bmn-chips')).not.toBeNull();
     expect(app().querySelector('.bmn-bar')).not.toBeNull();
-    // #11 why uses normal ink class
-    expect(app().querySelector('section label.card .bmn-why')).not.toBeNull();
+    // everyday examples replace scholarly why
+    expect(app().querySelector('section label.card .bmn-examples')).not.toBeNull();
+    expect(app().querySelector('section label.card .bmn-why')).toBeNull();
+    expect(app().textContent).toMatch(/e\.g\./);
+    expect(app().textContent).not.toMatch(/Dakshina, not loot/);
   });
 
   it('checking a sin updates the live count via engine', async () => {

@@ -200,9 +200,13 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
       if (!s) continue;
       const line = el('p', '');
       const warn = s.severity === 'yellow' ? '⚠️ ' : '';
-      line.textContent = `${warn}${s.playful_hinglish || s.playful_en || s.canon} — ${s.why} `;
+      const q = s.playful_hinglish || s.playful_en || s.canon;
+      line.textContent = `${warn}${q} `;
       line.append(verseLink(s.verses[0]));
       gate.append(line);
+      if (s.examples?.length) {
+        gate.append(el('p', `e.g. ${s.examples.slice(0, 2).join(' • ')}`, 'muted bmn-examples'));
+      }
     }
     card.append(gate);
     return card;

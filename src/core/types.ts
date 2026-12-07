@@ -31,6 +31,8 @@ export interface Sin {
   severity: Severity;
   /** ≤140 chars. */
   why: string;
+  /** 1–2 everyday Hinglish examples; shown in quiz + ticket instead of scholarly why. Red solemn never has these. */
+  examples?: string[];
   /** ch05 rebirth note; never ticket output in MVP. */
   scholar_note?: string;
 }

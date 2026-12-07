@@ -191,7 +191,7 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
       if (s.severity === 'red') return false;
       if (activeTag && !s.tags.includes(activeTag)) return false;
       if (query) {
-        const hay = `${s.canon} ${s.playful_en} ${s.playful_hinglish}`.toLowerCase();
+        const hay = `${s.canon} ${s.playful_en} ${s.playful_hinglish} ${(s.examples ?? []).join(' ')}`.toLowerCase();
         if (!hay.includes(query)) return false;
       }
       return true;
@@ -233,8 +233,16 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
       const q = s.playful_hinglish || s.playful_en || s.canon;
       const warn = s.severity === 'yellow' ? '⚠️ ' : '';
       row.append(el('span', `${warn}${q}`));
-      const why = el('div', s.why, 'bmn-why');
-      row.append(why);
+      if (s.examples?.length) {
+        const exList = document.createElement('ul');
+        exList.className = 'bmn-examples muted';
+        for (const ex of s.examples.slice(0, 2)) {
+          const li = document.createElement('li');
+          li.textContent = `e.g. ${ex}`;
+          exList.append(li);
+        }
+        row.append(exList);
+      }
       listSec.append(row);
     });
 
