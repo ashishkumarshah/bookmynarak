@@ -71,27 +71,6 @@ p.bmn-examples {
   padding-left: 0;
 }
 
-/* #4 — search full-width + chips flex */
-.card input[type='search'] {
-  width: 100%;
-  padding: 12px;
-  border-radius: 10px;
-  font: inherit;
-  background: #fff;
-  color: #000;
-  border: 1px solid var(--accent-2);
-}
-.bmn-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
-}
-.bmn-chips button[aria-pressed='true'] {
-  outline: 3px solid var(--gold);
-  outline-offset: 1px;
-}
-
 /* #5 — sticky bar never hides last cards; shadow makes overlap obvious */
 .bmn-list {
   padding-bottom: 24px;

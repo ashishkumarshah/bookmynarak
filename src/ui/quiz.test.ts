@@ -25,8 +25,9 @@ describe('quiz', () => {
     expect(app().querySelector('progress')).not.toBeNull();
     expect(app().querySelector('#bmn-progress')?.getAttribute('aria-live')).toBe('polite');
     expect(app().querySelector('section.bmn-list')?.getAttribute('aria-live')).toBe('polite');
-    // #4 chips layout hook + #5 sticky hook
-    expect(app().querySelector('.bmn-chips')).not.toBeNull();
+    // #5 sticky hook; no search/filter controls
+    expect(app().querySelector('input[type="search"]')).toBeNull();
+    expect(app().querySelector('.bmn-chips')).toBeNull();
     expect(app().querySelector('.bmn-bar')).not.toBeNull();
     // everyday examples replace scholarly why
     expect(app().querySelector('section label.card .bmn-examples')).not.toBeNull();
@@ -54,19 +55,24 @@ describe('quiz', () => {
     expect(app().textContent).toMatch(/1 paap →/);
   });
 
-  it('search narrows; grave entries share the same layout, no separate explorer', async () => {
+  it('no search controls; grave entries share the same layout, paged', async () => {
     await renderQuiz(app());
+    // no search/filter UI — straight paged list
+    expect(app().querySelector('input[type="search"]')).toBeNull();
+    expect(app().querySelector('.bmn-chips')).toBeNull();
     // grave scriptural entries share the same card layout — canon + plain e.g. examples, no jokes
     expect(app().querySelector('details')).toBeNull();
     expect(app().textContent).toMatch(/slays a Brahmin/);
+    expect(app().querySelectorAll('section label.card').length).toBe(15);
     expect(app().querySelectorAll('section label.card .bmn-examples').length).toBe(15);
     expect(app().textContent).toMatch(/e\.g\./);
     expect(app().textContent).not.toMatch(/Solemn entry/);
-    const search = app().querySelector('input[type="search"]') as HTMLInputElement;
-    search.value = 'jhooth';
-    search.dispatchEvent(new Event('input', { bubbles: true }));
-    const cards = app().querySelectorAll('section label.card');
-    expect(cards.length).toBeGreaterThan(0);
-    expect(cards.length).toBeLessThanOrEqual(15);
+    // pager advances through the deck
+    const next = [...app().querySelectorAll('.bmn-pager button')].find((b) =>
+      b.textContent?.includes('Next'),
+    ) as HTMLButtonElement;
+    next.click();
+    expect(app().querySelectorAll('section label.card').length).toBe(15);
+    expect(app().textContent).toMatch(/Paap 16–30 of 90/);
   });
 });

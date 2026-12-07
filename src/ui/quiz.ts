@@ -3,13 +3,6 @@ import type { Hell, Sin } from '../core/types';
 
 const PAGE_SIZE = 15;
 const STORE_KEY = 'bmn:selected:v1';
-const NAV_TAGS = [
-  { id: 'paisa', label: '💰 Paisa' },
-  { id: 'khana', label: '🍛 Khana' },
-  { id: 'dost', label: '👯 Dost' },
-  { id: 'kaam', label: '💼 Kaam' },
-  { id: 'bakwaas', label: '🗣️ Bakwaas' },
-] as const;
 
 interface Deck {
   hells: Hell[];
@@ -66,45 +59,11 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
     if (!deck.sins.some((s) => s.id === id)) selected.delete(id);
   }
 
-  let query = '';
-  let activeTag: string | null = null;
   let page = 0;
 
   root.textContent = '';
   root.append(el('h1', '🔥 BookMyNarak'));
   root.append(el('p', '2 min me apna Narak PNR nikalo. Tick your everyday paaps 👇', 'muted'));
-
-  // Search + tag chips
-  const controls = el('div', '', 'card');
-  const search = document.createElement('input');
-  search.type = 'search';
-  search.placeholder = 'Search paap… (e.g. jhooth, daan, shaadi)';
-  search.setAttribute('aria-label', 'Search sins');
-  search.addEventListener('input', () => {
-    query = search.value.trim().toLowerCase();
-    page = 0;
-    renderList();
-  });
-  controls.append(search);
-  const chips = el('div', '', 'bmn-chips');
-  const mkChip = (id: string | null, label: string) => {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.textContent = label;
-    b.setAttribute('aria-pressed', String(activeTag === id));
-    b.addEventListener('click', () => {
-      activeTag = id;
-      page = 0;
-      chips.querySelectorAll('button').forEach((c) => c.setAttribute('aria-pressed', 'false'));
-      b.setAttribute('aria-pressed', 'true');
-      renderList();
-    });
-    return b;
-  };
-  chips.append(mkChip(null, '✨ Sab'));
-  for (const t of NAV_TAGS) chips.append(mkChip(t.id, t.label));
-  controls.append(chips);
-  root.append(controls);
 
   const listSec = el('section', '', 'bmn-list');
   listSec.setAttribute('aria-live', 'polite');
@@ -162,14 +121,7 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
   }
 
   function visible(): Sin[] {
-    return deck.sins.filter((s) => {
-      if (activeTag && !s.tags.includes(activeTag)) return false;
-      if (query) {
-        const hay = `${s.canon} ${s.playful_en} ${s.playful_hinglish} ${(s.examples ?? []).join(' ')} ${s.why} ${s.verses.join(' ')}`.toLowerCase();
-        if (!hay.includes(query)) return false;
-      }
-      return true;
-    });
+    return deck.sins;
   }
 
   function renderList(): void {
