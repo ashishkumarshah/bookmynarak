@@ -15,7 +15,11 @@
     ],
     "severity": "red",
     "why": "Brahmin-slaying walks the Way of Yama (ch04:5). Solemn entry, no jokes.",
-    "scholar_note": "ch05:3 → consumptive; ch05:35 → ass/camel/buffalo"
+    "scholar_note": "ch05:3 → consumptive; ch05:35 → ass/camel/buffalo",
+    "examples": [
+      "Brahmin ki hatya karna",
+      "Vidwan ka vadh karna"
+    ]
   },
   {
     "id": "drink-intoxicant",
@@ -33,7 +37,11 @@
     ],
     "severity": "red",
     "why": "Drinkers of intoxicants go on the Way of Yama (ch04:5). Solemn entry.",
-    "scholar_note": "ch05:5 → discoloured teeth; ch05:35 → wolf/dog/jackal"
+    "scholar_note": "ch05:5 → discoloured teeth; ch05:35 → wolf/dog/jackal",
+    "examples": [
+      "Nashe me dhut rehna",
+      "Sharaab ka sevan karna"
+    ]
   },
   {
     "id": "slay-cow",
@@ -51,7 +59,11 @@
     ],
     "severity": "red",
     "why": "Cow-slaying goes on the Way of Yama (ch04:5). Solemn entry, no jokes.",
-    "scholar_note": "ch05:3 → hump-backed, imbecile"
+    "scholar_note": "ch05:3 → hump-backed, imbecile",
+    "examples": [
+      "Gau ki hatya karna",
+      "Gau ko ghaatak chot pahunchana"
+    ]
   },
   {
     "id": "infanticide",
@@ -68,7 +80,11 @@
       "gambhir"
     ],
     "severity": "red",
-    "why": "Infanticides go on the Way of Yama (ch04:5). Solemn entry, no jokes."
+    "why": "Infanticides go on the Way of Yama (ch04:5). Solemn entry, no jokes.",
+    "examples": [
+      "Navjaat ki hatya karna",
+      "Masoom shishu ki jaan lena"
+    ]
   },
   {
     "id": "murder-woman",
@@ -86,7 +102,11 @@
     ],
     "severity": "red",
     "why": "Murderers of women go on the Way of Yama (ch04:5). Solemn entry.",
-    "scholar_note": "ch05:4 → savage, full of diseases"
+    "scholar_note": "ch05:4 → savage, full of diseases",
+    "examples": [
+      "Mahila ki hatya karna",
+      "Aurat ki jaan lena"
+    ]
   },
   {
     "id": "destroy-embryo",
@@ -104,7 +124,11 @@
     ],
     "severity": "red",
     "why": "Destroyers of the embryo go on the Way (ch04:5). Solemn entry.",
-    "scholar_note": "ch05:4 → savage, full of diseases"
+    "scholar_note": "ch05:4 → savage, full of diseases",
+    "examples": [
+      "Garbh nasht karna",
+      "Bhroon ki hatya karna"
+    ]
   },
   {
     "id": "secret-sin",
@@ -121,7 +145,11 @@
       "gambhir"
     ],
     "severity": "red",
-    "why": "Secret sins walk the Way of Yama (ch04:5). Solemn entry, no jokes."
+    "why": "Secret sins walk the Way of Yama (ch04:5). Solemn entry, no jokes.",
+    "examples": [
+      "Chhup kar paap karna",
+      "Gupt roop se adharma karna"
+    ]
   },
   {
     "id": "steal-teacher-wealth",
@@ -1849,7 +1877,11 @@
     ],
     "severity": "red",
     "why": "Abuse of a minor goes to hell (ch05:29). Solemn entry, no jokes.",
-    "scholar_note": "ch05:29 → huge snake"
+    "scholar_note": "ch05:29 → huge snake",
+    "examples": [
+      "Nabaalig ka shoshan karna",
+      "Bacche se durvyavahar karna"
+    ]
   },
   {
     "id": "covet-friend-wife",

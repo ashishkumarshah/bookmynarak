@@ -23,10 +23,11 @@ paap). Never the victim, never a disabled person, never a god.
   quiz. Includes: Vaitarani-fall sins, ch05:26-27 (user-kept joke entries),
   ch05:3-11 (dark entries — each carries the stigma disclaimer: *"joke targets
   the act, never the person"*).
-- **Red — scholarly, inline with the rest.** ch04:5 grave cluster (Brahmin-slaying,
+- **Red — scholarly, same layout, no jokes.** ch04:5 grave cluster (Brahmin-slaying,
   intoxicants, cow-killing, infanticide, murder of women, embryo-killing,
-  secret sins). Plain canon + scholarly `why`, **no `playful_*`**, no slang, no
-  `lol`. Quoting the book is not blasphemy — no separate gate, no hiding.
+  secret sins). Plain canon, **no `playful_*`**, no slang, no `lol`, plain
+  `examples[1..2]` (no jokes). Quoting the book is not blasphemy — same card
+  layout as every other sin.
 
 Validator enforces: red ⇒ `playful_en == ""` **and** `playful_hinglish == ""`
 **and** `tags` includes `gambhir`.

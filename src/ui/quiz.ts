@@ -204,24 +204,20 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
       box.setAttribute('aria-label', `Question ${n} of ${items.length}: ${s.canon}`);
       box.addEventListener('change', () => toggle(s.id, box.checked));
       row.append(box);
-      if (s.severity === 'red') {
-        // Grave scriptural entries — scholarly inline, no jokes. Just quoting the book.
-        row.append(el('span', `${s.canon} [${s.verses.join(', ')}]`));
-        row.append(el('p', s.why, 'muted'));
-      } else {
-        const q = s.playful_hinglish || s.playful_en || s.canon;
-        const warn = s.severity === 'yellow' ? '⚠️ ' : '';
-        row.append(el('span', `${warn}${q}`));
-        if (s.examples?.length) {
-          const exList = document.createElement('ul');
-          exList.className = 'bmn-examples muted';
-          for (const ex of s.examples.slice(0, 2)) {
-            const li = document.createElement('li');
-            li.textContent = `e.g. ${ex}`;
-            exList.append(li);
-          }
-          row.append(exList);
+      // All 90 share one layout: question line + e.g. examples.
+      // Red grave entries keep scholarly wording (canon, no jokes) — same structure.
+      const q = s.playful_hinglish || s.playful_en || s.canon;
+      const warn = s.severity === 'yellow' ? '⚠️ ' : '';
+      row.append(el('span', `${warn}${q}`));
+      if (s.examples?.length) {
+        const exList = document.createElement('ul');
+        exList.className = 'bmn-examples muted';
+        for (const ex of s.examples.slice(0, 2)) {
+          const li = document.createElement('li');
+          li.textContent = `e.g. ${ex}`;
+          exList.append(li);
         }
+        row.append(exList);
       }
       listSec.append(row);
     });

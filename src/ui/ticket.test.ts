@@ -82,4 +82,13 @@ describe('ticket', () => {
     expect(app().textContent).toMatch(/e\.g\./);
     expect(app().textContent).not.toMatch(/Pay up before the noose/);
   });
+
+  it('grave entry shares ticket layout: canon + verse + plain e.g., no jokes', async () => {
+    const param = encodeTicket(['slay-cow', 'repay-debt-no'], ORDER);
+    await renderTicket(app(), param);
+    expect(app().textContent).toMatch(/slays a cow/);
+    expect(app().textContent).toMatch(/ch04:5/);
+    expect(app().textContent).toMatch(/Gau ki hatya karna/);
+    expect(app().querySelector('.bmn-examples')).not.toBeNull();
+  });
 });
