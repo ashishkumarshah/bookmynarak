@@ -89,6 +89,8 @@ function checkSins(sins, hellIds, where) {
       fail(`${w} (${s.id}): red solemn must have empty playful_*`);
     if (s.severity === 'red' && !s.tags.includes('gambhir'))
       fail(`${w} (${s.id}): red must carry gambhir tag`);
+    if (s.severity !== 'red' && s.tags.includes('gambhir'))
+      fail(`${w} (${s.id}): gambhir is red-only (B3 audit)`);
   }
   return ids;
 }
