@@ -14,3 +14,12 @@
   boiling oil, elephants, worms, crows, pincers). The source gives general
   torments, not a 1:1 hell→torment table — `mapping_confidence: inferred`
   marks editorial assignment; `direct` marks name + torment both in the verse.
+
+## Dropped (B2a, see COPY.md §4)
+
+ch04 file-lines 45-49 (within vv18-24) are omitted from `sins.json`: the
+liquor-selling Brahmin + low-caste consort entry, the put-aside-duties /
+flesh-and-liquor entry, and the Shudra-studies-Vedas / wears-thread entry.
+Historical varna norms — not endorsed; full text stays in `GarudaPurana/ch04.md`.
+Kept from the same passage: coveting/abducting others' wives + slandering
+virtuous women (`covet-king-wife`, `abduct-wife`, `slander-virtuous`, v24).
