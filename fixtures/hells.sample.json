@@ -1,0 +1,29 @@
+[
+  {
+    "id": "tamisra",
+    "name_sa": "Tāmisra",
+    "punishment_en": "Hurled into the dark hell; beaten by Yama's messengers",
+    "duration": "until the end of the age",
+    "verses": ["ch03:58", "ch03:61", "ch03:66"],
+    "mapping_confidence": "direct",
+    "isRiver": false
+  },
+  {
+    "id": "kumbhipaka",
+    "name_sa": "Kumbhīpāka",
+    "punishment_en": "Baked in pits of fire; cooled in the sword-leaf forest",
+    "duration": "until the coming of the deluge",
+    "verses": ["ch03:63", "ch04:52", "ch04:59"],
+    "mapping_confidence": "direct",
+    "isRiver": false
+  },
+  {
+    "id": "vaitarani",
+    "name_sa": "Vaitaraṇī",
+    "punishment_en": "Hurl into the foremost hell: a seething river of pus and blood",
+    "duration": "until the coming of the deluge",
+    "verses": ["ch02:15", "ch04:26", "ch04:55"],
+    "mapping_confidence": "direct",
+    "isRiver": true
+  }
+]
