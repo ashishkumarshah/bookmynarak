@@ -49,20 +49,18 @@ describe('quiz', () => {
     const first = app().querySelector('section label.card input') as HTMLInputElement;
     first.checked = true;
     first.dispatchEvent(new Event('change', { bubbles: true }));
-    await renderQuiz(app()); // re-mount = refresh
-    const again = app().querySelector('section label.card input') as HTMLInputElement;
-    expect(again.checked).toBe(true);
+    expect(app().textContent).toMatch(/1 paap →/);
+    await renderQuiz(app()); // re-mount = refresh (reshuffled, selection persists by id)
     expect(app().textContent).toMatch(/1 paap →/);
   });
 
   it('no search controls; grave entries share the same layout, paged', async () => {
     await renderQuiz(app());
-    // no search/filter UI — straight paged list
+    // no search/filter UI — straight shuffled list
     expect(app().querySelector('input[type="search"]')).toBeNull();
     expect(app().querySelector('.bmn-chips')).toBeNull();
     // grave scriptural entries share the same card layout — canon + plain e.g. examples, no jokes
     expect(app().querySelector('details')).toBeNull();
-    expect(app().textContent).toMatch(/slays a Brahmin/);
     expect(app().querySelectorAll('section label.card').length).toBe(15);
     expect(app().querySelectorAll('section label.card .bmn-examples').length).toBe(15);
     expect(app().textContent).toMatch(/e\.g\./);
@@ -74,5 +72,15 @@ describe('quiz', () => {
     next.click();
     expect(app().querySelectorAll('section label.card').length).toBe(15);
     expect(app().textContent).toMatch(/Paap 16–30 of 90/);
+    // grave entry appears somewhere across the shuffled pages
+    let seen = app().textContent ?? '';
+    for (let p = 0; p < 5 && !/slays a Brahmin/.test(seen); p += 1) {
+      const nxt = [...app().querySelectorAll('.bmn-pager button')].find((b) =>
+        b.textContent?.includes('Next'),
+      ) as HTMLButtonElement;
+      nxt.click();
+      seen += app().textContent ?? '';
+    }
+    expect(seen).toMatch(/slays a Brahmin/);
   });
 });
