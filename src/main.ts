@@ -1,8 +1,8 @@
 import './styles.css';
 
 /**
- * Router (D1): quiz by default; ticket (?d= / #d=) and demo (?demo=1) routes
- * lazy-load their heavy modules. Cold-scan ticket must work from URL alone.
+ * Router (D3): `/` landing → `?quiz=1` questionnaire → `?d=` / `#d=` ticket,
+ * `?demo=1` fixed demo ticket. Ticket + demo render from URL alone (cold scan).
  */
 
 function getTicketParam(): string | null {
@@ -34,24 +34,29 @@ async function boot(): Promise<void> {
   const ticket = getTicketParam();
 
   if (ticket || params.get('demo') === '1') {
-    // Full ticket view lands in D2 — stub keeps ?d= cold-load routing proven.
     app.append(el('h1', '🎫 BookMyNarak — ticket'));
     app.append(el('p', 'Ticket view is loading…', 'muted'));
     try {
       const { renderTicket } = await import('./ui/ticket');
       await renderTicket(app, ticket ?? 'demo');
     } catch {
-      app.append(el('p', 'Ticket view lands in D2. Your link is safe — come back soon.', 'muted'));
+      app.append(el('p', 'Ticket view failed to load. Your link is safe — come back soon.', 'muted'));
       const cta = document.createElement('a');
-      cta.href = import.meta.env.BASE_URL;
+      cta.href = `${import.meta.env.BASE_URL}?quiz=1`;
       cta.textContent = 'Make yours →';
       app.append(cta);
     }
     return;
   }
 
-  const { renderQuiz } = await import('./ui/quiz');
-  await renderQuiz(app);
+  if (params.get('quiz') === '1') {
+    const { renderQuiz } = await import('./ui/quiz');
+    await renderQuiz(app);
+    return;
+  }
+
+  const { renderLanding } = await import('./ui/landing');
+  renderLanding(app);
 }
 
 void boot();
