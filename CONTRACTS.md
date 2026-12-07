@@ -74,7 +74,7 @@ Hindi toggle — all V2. Ticket shows **hells + why only**.
 `paisa` (money), `khana` (food), `dost` (friends/family), `kaam` (work/cheating),
 `bakwaas` (gossip/laziness), `gambhir` (grave/scholarly — red only, 1:1 with red).
 
-Tags drive search/filter chips in D1. Nothing hidden: all sins coverable.
+Tags are data-only grouping (B3 audits). Nothing hidden: all sins listed.
 
 ## 2. Core API (`src/core/`, pure — no DOM, A1 `check:core` enforces)
 
