@@ -51,6 +51,7 @@ label.card span {
   font-weight: 600;
 }
 label.card div.muted,
+label.card p.muted,
 label.card .bmn-examples {
   flex-basis: 100%;
   margin-left: 34px;

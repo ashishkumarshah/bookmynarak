@@ -71,7 +71,7 @@ describe('ticket', () => {
     expect(h2s.filter((t) => t.startsWith('Headline Narak')).length).toBe(1);
     // #10 unified torment disclosure
     const sums = [...app().querySelectorAll('summary')].map((s) => s.textContent ?? '');
-    expect(sums.filter((t) => t.includes('Saza + kyun dekho')).length).toBeGreaterThan(0);
+    expect(sums.filter((t) => t.includes('Punishment')).length).toBeGreaterThan(0);
     expect(sums.join('|')).not.toMatch(/Torment details/);
     // #9 copy/share + QR hooks
     expect(app().querySelector('.bmn-qr-art')).not.toBeNull();
