@@ -1,0 +1,28 @@
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python venv (pre-existing, not part of site)
+.venv/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor
+.vscode/*
+.idea/*
+*.swp
+*.swo
+
+# Env
+.env
+.env.local
+.env.*.local
