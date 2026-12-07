@@ -1,0 +1,191 @@
+[
+  {
+    "id": "tamisra",
+    "name_sa": "Tāmisra",
+    "punishment_en": "Hurled into the dark hell; beaten by Yama's messengers",
+    "duration": "until the end of the age",
+    "verses": ["ch03:58", "ch03:61", "ch03:66"],
+    "mapping_confidence": "direct",
+    "isRiver": false
+  },
+  {
+    "id": "lohashanku",
+    "name_sa": "Lohaśaṅku",
+    "punishment_en": "Pierced with iron spears and beaten with hammers",
+    "duration": "until the end of the age",
+    "verses": ["ch03:48", "ch03:61"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "maharaurava-shalmali",
+    "name_sa": "Mahāraurava-Śālmali",
+    "punishment_en": "Bound head-down on the burning silk-cotton tree and beaten",
+    "duration": "until the end of the age",
+    "verses": ["ch03:34", "ch03:61"],
+    "mapping_confidence": "direct",
+    "isRiver": false
+  },
+  {
+    "id": "raurava",
+    "name_sa": "Raurava",
+    "punishment_en": "Tormented amid terrible cries; struck with hammers and maces",
+    "duration": "until the end of the age",
+    "verses": ["ch03:46", "ch03:61", "ch03:66"],
+    "mapping_confidence": "direct",
+    "isRiver": false
+  },
+  {
+    "id": "kudmala",
+    "name_sa": "Kuḍmala",
+    "punishment_en": "Squeezed in machines like sugar-cane; smelted like ore",
+    "duration": "until the end of the age",
+    "verses": ["ch03:50", "ch03:51", "ch03:61"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "kalasutraka",
+    "name_sa": "Kālasūtraka",
+    "punishment_en": "Cut with saws like firewood; chopped with axes",
+    "duration": "until the end of the age",
+    "verses": ["ch03:49", "ch03:61"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "putimrittika",
+    "name_sa": "Pūtimṛittikā",
+    "punishment_en": "Plunged into pits of worms and eaten away",
+    "duration": "until the end of the age",
+    "verses": ["ch03:54", "ch03:62"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "sanghata",
+    "name_sa": "Saṅghāta",
+    "punishment_en": "Limbs broken on sharp leaves; bitten by dogs",
+    "duration": "until the end of the age",
+    "verses": ["ch03:47", "ch03:62"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "lohitoda",
+    "name_sa": "Lohitoda",
+    "punishment_en": "Plunged into heated oil and turned like a frying cake",
+    "duration": "until the end of the age",
+    "verses": ["ch03:52", "ch03:62"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "savisha",
+    "name_sa": "Saviṣa",
+    "punishment_en": "Given boiling oil to drink; burning inside",
+    "duration": "until the end of the age",
+    "verses": ["ch03:55", "ch03:62"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "sampratapana",
+    "name_sa": "Sampratāpana",
+    "punishment_en": "Burning torment; surrounded with blazing charcoal and torches",
+    "duration": "until the end of the age",
+    "verses": ["ch03:51", "ch03:62", "ch03:64"],
+    "mapping_confidence": "direct",
+    "isRiver": false
+  },
+  {
+    "id": "mahanirava",
+    "name_sa": "Mahāniraya",
+    "punishment_en": "Thrown before maddened elephants; dashed from heights",
+    "duration": "until the end of the age",
+    "verses": ["ch03:53", "ch03:54", "ch03:62"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "kaka",
+    "name_sa": "Kāka",
+    "punishment_en": "Pecked in head, eyes and face by flesh-eating crows",
+    "duration": "until the end of the age",
+    "verses": ["ch03:55", "ch03:62"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "ulu",
+    "name_sa": "Ulu",
+    "punishment_en": "Torn with pincers amid quarrels over debts",
+    "duration": "until the end of the age",
+    "verses": ["ch03:56", "ch03:57", "ch03:62"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "sanjivana",
+    "name_sa": "Sañjīvana",
+    "punishment_en": "Beaten senseless, revived, and beaten again",
+    "duration": "until the end of the age",
+    "verses": ["ch03:39", "ch03:46", "ch03:63"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "mahapathin",
+    "name_sa": "Mahāpathin",
+    "punishment_en": "Dragged by noose along the dreadful road to the hells",
+    "duration": "until the end of the age",
+    "verses": ["ch03:33", "ch03:63"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "avichi",
+    "name_sa": "Avīchi",
+    "punishment_en": "Bound with nooses, mouths filled with dust, hammered",
+    "duration": "until the end of the age",
+    "verses": ["ch03:48", "ch03:63"],
+    "mapping_confidence": "inferred",
+    "isRiver": false
+  },
+  {
+    "id": "andhatamisra",
+    "name_sa": "Andhatāmisra",
+    "punishment_en": "Cast into uttermost darkness for unrighteous family greed",
+    "duration": "until the end of the age",
+    "verses": ["ch03:63", "ch03:66", "ch03:70"],
+    "mapping_confidence": "direct",
+    "isRiver": false
+  },
+  {
+    "id": "kumbhipaka",
+    "name_sa": "Kumbhīpāka",
+    "punishment_en": "Baked in pits of fire; cooled in the sword-leaf forest",
+    "duration": "until the coming of the deluge",
+    "verses": ["ch03:63", "ch04:52", "ch04:59"],
+    "mapping_confidence": "direct",
+    "isRiver": false
+  },
+  {
+    "id": "tapana",
+    "name_sa": "Tapana",
+    "punishment_en": "Heated torment; plunged into heated butter",
+    "duration": "until the coming of the deluge",
+    "verses": ["ch03:52", "ch03:64", "ch04:59"],
+    "mapping_confidence": "direct",
+    "isRiver": false
+  },
+  {
+    "id": "vaitarani",
+    "name_sa": "Vaitaraṇī",
+    "punishment_en": "Hurl into the foremost hell: a seething river of pus and blood",
+    "duration": "until the coming of the deluge",
+    "verses": ["ch02:15", "ch04:26", "ch04:55"],
+    "mapping_confidence": "direct",
+    "isRiver": true
+  }
+]
