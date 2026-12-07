@@ -6,7 +6,7 @@ The engine (`src/core`: sin→hell ranking, PNR, bitmask codec) and the QR wrapp
 (`src/qr`) are frozen behind `CONTRACTS.md`. A redesign touches only:
 
 1. **`src/ui/tokens.css`** — every color, font, radius, spacing, and slot value.
-2. **Components in `src/ui/`** — `landing.ts` (Header), `quiz.ts` (Questionnaire),
+2. **Components in `src/ui/`** — `quiz.ts` (Questionnaire),
    `ticket.ts` (Ticket), plus `styles.css` (global).
 
 Recipe:
