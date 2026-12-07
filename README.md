@@ -39,7 +39,7 @@ Sin/hell content derives from `GarudaPurana/` (1911 Wood/Subrahmanyam translatio
 
 - `src/core/` — pure sin→hell engine + ticket codec (no DOM)
 - `src/qr/` — QR render wrapper (swappable, offline, lazy-loaded)
-- `src/ui/` — landing, questionnaire, ticket views + `tokens.css` reskin kit
+- `src/ui/` — questionnaire, ticket views + `tokens.css` reskin kit
 - `data/` — `hells.json` (21 incl Vaitarani), `sins.json` (70-90, full deck)
 - `fixtures/` — 10-sin + 3-hell samples so C/D build without full copy
 - `GarudaPurana/` — scripture source (untouched)

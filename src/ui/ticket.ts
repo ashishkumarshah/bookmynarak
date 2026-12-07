@@ -76,7 +76,7 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
       back.append(backBtn);
       nav.append(back);
       const cta = document.createElement('a');
-      cta.href = `${import.meta.env.BASE_URL}?quiz=1`;
+      cta.href = `${import.meta.env.BASE_URL}`;
       const btn = document.createElement('button');
       btn.textContent = 'Make my own ticket 🔥';
       cta.append(btn);
@@ -216,7 +216,7 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
     const wrap = el('div', '', 'card no-print');
     wrap.append(el('p', 'What is this? Apne paap gin ke apna Narak PNR nikalo 👇'));
     const a = document.createElement('a');
-    a.href = `${import.meta.env.BASE_URL}?quiz=1`;
+    a.href = `${import.meta.env.BASE_URL}`;
     const btn = document.createElement('button');
     btn.textContent = 'Make yours 🔥';
     a.append(btn);

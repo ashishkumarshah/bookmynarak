@@ -2,7 +2,7 @@
    BookMyNarak redesign kit — the ONLY file a reskin must touch
    (plus components in src/ui/). Never touch src/core or src/qr.
    See CONTRIBUTING.md "Reskin in 2 hours". Slots:
-     Header        → src/ui/landing.ts h1 + ticket h1
+     Header        → src/ui/quiz.ts h1 + ticket h1
      Questionnaire → src/ui/quiz.ts section label.card rows + pager + sticky bar
      Ticket        → src/ui/ticket.ts .card hell cards + details gore-gate
      QRBox         → src/qr/render.ts output div (styled here, logic untouched)

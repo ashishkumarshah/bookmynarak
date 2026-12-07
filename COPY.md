@@ -32,7 +32,7 @@ paap). Never the victim, never a disabled person, never a god.
 Validator enforces: red ⇒ `playful_en == ""` **and** `playful_hinglish == ""`
 **and** `tags` includes `gambhir`.
 
-## 3. Disclaimer + privacy (renders on landing, questionnaire, every ticket)
+## 3. Disclaimer + privacy (renders on questionnaire, every ticket)
 
 > **Satire, not religious advice.** Inspired by the Garuda Purana (1911
 > Wood/Subrahmanyam translation). Full source in `GarudaPurana/`. Nothing

@@ -95,7 +95,7 @@ p.bmn-examples {
   height: 12px;
 }
 
-/* #6 — landing + ticket CTAs wrap cleanly */
+/* #6 — quiz + ticket CTAs wrap cleanly */
 .card.no-print {
   display: flex;
   flex-wrap: wrap;
