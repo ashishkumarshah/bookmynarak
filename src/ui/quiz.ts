@@ -59,6 +59,14 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
     if (!deck.sins.some((s) => s.id === id)) selected.delete(id);
   }
 
+  // Shuffle display order on every load (Fisher-Yates).
+  // Display-only: codec/PNR still use canon orderedIds, engine is order-free.
+  const display = [...deck.sins];
+  for (let i = display.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [display[i], display[j]] = [display[j], display[i]];
+  }
+
   let page = 0;
 
   root.textContent = '';
@@ -121,7 +129,7 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
   }
 
   function visible(): Sin[] {
-    return deck.sins;
+    return display;
   }
 
   function renderList(): void {
