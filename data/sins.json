@@ -4,42 +4,69 @@
     "canon": "slays a Brahmin",
     "playful_en": "",
     "playful_hinglish": "",
-    "verses": ["ch04:5"],
-    "hells": ["kumbhipaka"],
-    "tags": ["gambhir"],
+    "verses": [
+      "ch04:5"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "gambhir"
+    ],
     "severity": "red",
-    "why": "Brahmin-slaying walks the Way of Yama (ch04:5). Solemn entry, no jokes."
+    "why": "Brahmin-slaying walks the Way of Yama (ch04:5). Solemn entry, no jokes.",
+    "scholar_note": "ch05:3 → consumptive; ch05:35 → ass/camel/buffalo"
   },
   {
     "id": "drink-intoxicant",
     "canon": "drinks intoxicants",
     "playful_en": "",
     "playful_hinglish": "",
-    "verses": ["ch04:5"],
-    "hells": ["kumbhipaka"],
-    "tags": ["gambhir"],
+    "verses": [
+      "ch04:5"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "gambhir"
+    ],
     "severity": "red",
-    "why": "Drinkers of intoxicants go on the Way of Yama (ch04:5). Solemn entry."
+    "why": "Drinkers of intoxicants go on the Way of Yama (ch04:5). Solemn entry.",
+    "scholar_note": "ch05:5 → discoloured teeth; ch05:35 → wolf/dog/jackal"
   },
   {
     "id": "slay-cow",
     "canon": "slays a cow",
     "playful_en": "",
     "playful_hinglish": "",
-    "verses": ["ch04:5"],
-    "hells": ["kumbhipaka"],
-    "tags": ["gambhir"],
+    "verses": [
+      "ch04:5"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "gambhir"
+    ],
     "severity": "red",
-    "why": "Cow-slaying goes on the Way of Yama (ch04:5). Solemn entry, no jokes."
+    "why": "Cow-slaying goes on the Way of Yama (ch04:5). Solemn entry, no jokes.",
+    "scholar_note": "ch05:3 → hump-backed, imbecile"
   },
   {
     "id": "infanticide",
     "canon": "kills an infant",
     "playful_en": "",
     "playful_hinglish": "",
-    "verses": ["ch04:5"],
-    "hells": ["kumbhipaka"],
-    "tags": ["gambhir"],
+    "verses": [
+      "ch04:5"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "gambhir"
+    ],
     "severity": "red",
     "why": "Infanticides go on the Way of Yama (ch04:5). Solemn entry, no jokes."
   },
@@ -48,31 +75,51 @@
     "canon": "murders a woman",
     "playful_en": "",
     "playful_hinglish": "",
-    "verses": ["ch04:5"],
-    "hells": ["kumbhipaka"],
-    "tags": ["gambhir"],
+    "verses": [
+      "ch04:5"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "gambhir"
+    ],
     "severity": "red",
-    "why": "Murderers of women go on the Way of Yama (ch04:5). Solemn entry."
+    "why": "Murderers of women go on the Way of Yama (ch04:5). Solemn entry.",
+    "scholar_note": "ch05:4 → savage, full of diseases"
   },
   {
     "id": "destroy-embryo",
     "canon": "destroys an embryo",
     "playful_en": "",
     "playful_hinglish": "",
-    "verses": ["ch04:5"],
-    "hells": ["kumbhipaka"],
-    "tags": ["gambhir"],
+    "verses": [
+      "ch04:5"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "gambhir"
+    ],
     "severity": "red",
-    "why": "Destroyers of the embryo go on the Way (ch04:5). Solemn entry."
+    "why": "Destroyers of the embryo go on the Way (ch04:5). Solemn entry.",
+    "scholar_note": "ch05:4 → savage, full of diseases"
   },
   {
     "id": "secret-sin",
     "canon": "commits secret sins",
     "playful_en": "",
     "playful_hinglish": "",
-    "verses": ["ch04:5"],
-    "hells": ["tamisra"],
-    "tags": ["gambhir"],
+    "verses": [
+      "ch04:5"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "gambhir"
+    ],
     "severity": "red",
     "why": "Secret sins walk the Way of Yama (ch04:5). Solemn entry, no jokes."
   },
@@ -81,20 +128,34 @@
     "canon": "steals the wealth of the teacher",
     "playful_en": "Guru ka paisa khaya?",
     "playful_hinglish": "Guru ka dhan hadap liya?",
-    "verses": ["ch04:6"],
-    "hells": ["tamisra"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:6",
+      "ch05:48"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "yellow",
-    "why": "Stealing the teacher's wealth leads to the Way (ch04:6). Dakshina, not loot."
+    "why": "Stealing the teacher's wealth leads to the Way (ch04:6). Dakshina, not loot.",
+    "scholar_note": "ch05:38-40 brahmin wealth afflicts seven generations"
   },
   {
     "id": "steal-temple-property",
     "canon": "steals temple property",
     "playful_en": "Mandir ka chanda kha gaye?",
     "playful_hinglish": "Mandir ka maal apna bana liya?",
-    "verses": ["ch04:6"],
-    "hells": ["tamisra"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:6"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "yellow",
     "why": "Temple-property theft walks the Way of Yama (ch04:6). Prasad, not property."
   },
@@ -103,9 +164,15 @@
     "canon": "takes away the possessions of women",
     "playful_en": "Kisi aurat ka haq cheena?",
     "playful_hinglish": "Aurat ka dhan daba liya?",
-    "verses": ["ch04:6"],
-    "hells": ["sanghata"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:6"
+    ],
+    "hells": [
+      "sanghata"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "yellow",
     "why": "Taking women's possessions goes on the Way (ch04:6). Haq marna = paap."
   },
@@ -114,9 +181,15 @@
     "canon": "steals the possessions of children",
     "playful_en": "Bacchon ka hissa khaya?",
     "playful_hinglish": "Bacchon ka haq maar liya?",
-    "verses": ["ch04:6"],
-    "hells": ["sanghata"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:6"
+    ],
+    "hells": [
+      "sanghata"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "yellow",
     "why": "Stealing children's things walks the Way (ch04:6). Chhota haath, bada paap."
   },
@@ -125,9 +198,15 @@
     "canon": "does not repay debts",
     "playful_en": "Took money and ghosted?",
     "playful_hinglish": "Paise liye, lautaye nahi?",
-    "verses": ["ch04:7"],
-    "hells": ["tamisra"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:7"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "green",
     "why": "Debt-dodgers walk the Way of Yama (ch04:7). Pay up before the noose."
   },
@@ -136,20 +215,34 @@
     "canon": "misappropriates deposits",
     "playful_en": "Amanat me khayanat?",
     "playful_hinglish": "Amanat ka paisa kha gaye?",
-    "verses": ["ch04:7"],
-    "hells": ["lohitoda"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:7",
+      "ch05:37"
+    ],
+    "hells": [
+      "lohitoda"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "yellow",
-    "why": "Misappropriating deposits walks the Way (ch04:7). Amanat me khayanat."
+    "why": "Misappropriating deposits walks the Way (ch04:7). Amanat me khayanat.",
+    "scholar_note": "ch05:37 → brahmin-fiend"
   },
   {
     "id": "betray-confidence",
     "canon": "betrays confidence",
     "playful_en": "Bharosa tod diya?",
     "playful_hinglish": "Raaz khol diya sabke saamne?",
-    "verses": ["ch04:7"],
-    "hells": ["lohitoda"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:7"
+    ],
+    "hells": [
+      "lohitoda"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
     "why": "Betrayers of confidence go on the Way (ch04:7). Raazdaar nahi, gaddar."
   },
@@ -158,20 +251,33 @@
     "canon": "kills with poisonous food",
     "playful_en": "Khane me zeher milaya?",
     "playful_hinglish": "Zeherila khana khilaya?",
-    "verses": ["ch04:7"],
-    "hells": ["kumbhipaka"],
-    "tags": ["khana"],
+    "verses": [
+      "ch04:7"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "khana"
+    ],
     "severity": "yellow",
-    "why": "Killers by poisoned food walk the Way (ch04:7). Straight to Kumbhipaka."
+    "why": "Killers by poisoned food walk the Way (ch04:7). Straight to Kumbhipaka.",
+    "scholar_note": "ch05:10 → insane"
   },
   {
     "id": "depreciate-merit",
     "canon": "seizes faults and depreciates merit",
     "playful_en": "Dusron ki burai ki?",
     "playful_hinglish": "Achche ko neecha dikhaya?",
-    "verses": ["ch04:8"],
-    "hells": ["tamisra"],
-    "tags": ["bakwaas"],
+    "verses": [
+      "ch04:8"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
     "severity": "green",
     "why": "Fault-seizers who depreciate merit walk the Way (ch04:8). Ninda = ticket."
   },
@@ -180,9 +286,15 @@
     "canon": "turns away from the company of the good",
     "playful_en": "Achchi sangat chhod di?",
     "playful_hinglish": "Buri sangat pakad li?",
-    "verses": ["ch04:8"],
-    "hells": ["tamisra"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:8"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "green",
     "why": "Those attached to the wicked walk the Way (ch04:8). Sangat ka asar."
   },
@@ -191,9 +303,15 @@
     "canon": "despises places of pilgrimage",
     "playful_en": "Teerth ka mazak udaya?",
     "playful_hinglish": "Dharm-sthal ka apmaan kiya?",
-    "verses": ["ch04:9"],
-    "hells": ["mahapathin"],
-    "tags": ["bakwaas"],
+    "verses": [
+      "ch04:9"
+    ],
+    "hells": [
+      "mahapathin"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
     "severity": "green",
     "why": "Despisers of pilgrimage walk the Way (ch04:9). Teerth pe taana = paap."
   },
@@ -202,20 +320,34 @@
     "canon": "disparages the Vedas and scriptures",
     "playful_en": "Shastron ko nakara?",
     "playful_hinglish": "Vedon ka apmaan kiya?",
-    "verses": ["ch04:9"],
-    "hells": ["mahapathin"],
-    "tags": ["bakwaas"],
+    "verses": [
+      "ch04:9",
+      "ch05:7"
+    ],
+    "hells": [
+      "mahapathin"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
     "severity": "yellow",
-    "why": "Disparagers of the Vedas walk the Way (ch04:9). Granth ka ghamand nahi."
+    "why": "Disparagers of the Vedas walk the Way (ch04:9). Granth ka ghamand nahi.",
+    "scholar_note": "ch05:7 → jaundiced"
   },
   {
     "id": "elated-at-misery",
     "canon": "is elated at seeing the miserable",
     "playful_en": "Dusre ke dukh pe khush?",
     "playful_hinglish": "Girta dekh taaliyan bajayi?",
-    "verses": ["ch04:10"],
-    "hells": ["putimrittika"],
-    "tags": ["bakwaas"],
+    "verses": [
+      "ch04:10"
+    ],
+    "hells": [
+      "putimrittika"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
     "severity": "green",
     "why": "Those elated at misery walk the Way (ch04:10). Schadenfreude, Sanskrit edition."
   },
@@ -224,9 +356,15 @@
     "canon": "speaks evil words",
     "playful_en": "Zeherili baatein boli?",
     "playful_hinglish": "Hamesha kadwa bola?",
-    "verses": ["ch04:10"],
-    "hells": ["putimrittika"],
-    "tags": ["bakwaas"],
+    "verses": [
+      "ch04:10"
+    ],
+    "hells": [
+      "putimrittika"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
     "severity": "green",
     "why": "Evil-speakers walk the Way of Yama (ch04:10). Kadwi boli, kadwa phal."
   },
@@ -235,9 +373,15 @@
     "canon": "listens to no good counsel",
     "playful_en": "Bado ki salah thukrayi?",
     "playful_hinglish": "Samjhaya, phir bhi nahi suna?",
-    "verses": ["ch04:11"],
-    "hells": ["kudmala"],
-    "tags": ["bakwaas"],
+    "verses": [
+      "ch04:11"
+    ],
+    "hells": [
+      "kudmala"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
     "severity": "green",
     "why": "Those deaf to counsel walk the Way (ch04:11). Sunna bhi punya hai."
   },
@@ -246,20 +390,36 @@
     "canon": "dishonours mother and father",
     "playful_en": "Parents ki baat taali?",
     "playful_hinglish": "Maa-baap ko ignore kiya?",
-    "verses": ["ch04:14"],
-    "hells": ["vaitarani"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:14",
+      "ch05:25"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
-    "why": "Those who dishonour parents sink in Vaitarani (ch04:14). Call home."
+    "why": "Those who dishonour parents sink in Vaitarani (ch04:14). Call home.",
+    "scholar_note": "ch05:25 hater of parents → destroyed in womb"
   },
   {
     "id": "dishonour-teacher",
     "canon": "dishonours teachers and elders",
     "playful_en": "Guru ka apmaan kiya?",
     "playful_hinglish": "Teacher ki beizzati ki?",
-    "verses": ["ch04:14"],
-    "hells": ["vaitarani"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:14",
+      "ch04:49",
+      "ch05:25"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
     "why": "Dishonouring teachers sinks you in Vaitarani (ch04:14). Guru sambhal ke."
   },
@@ -268,20 +428,34 @@
     "canon": "abandons a faithful wife",
     "playful_en": "Wafadar saathi chhod diya?",
     "playful_hinglish": "Saathi ko beech me chhoda?",
-    "verses": ["ch04:15"],
-    "hells": ["vaitarani"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:15",
+      "ch05:24"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
-    "why": "Abandoners of faithful wives fall in Vaitarani (ch04:15). Saat phere yaad?"
+    "why": "Abandoners of faithful wives fall in Vaitarani (ch04:15). Saat phere yaad?",
+    "scholar_note": "ch05:24 → ruddy goose"
   },
   {
     "id": "ascribe-evil-good",
     "canon": "ascribes evil to the good",
     "playful_en": "Achche ko bura kaha?",
     "playful_hinglish": "Nek pe ilzaam lagaya?",
-    "verses": ["ch04:16"],
-    "hells": ["vaitarani"],
-    "tags": ["bakwaas"],
+    "verses": [
+      "ch04:16"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
     "severity": "yellow",
     "why": "Those who malign the good fall in Vaitarani (ch04:16). Daag = dubki."
   },
@@ -290,31 +464,53 @@
     "canon": "breaks promises and sends the hopeful away empty",
     "playful_en": "Vada karke mukar gaye?",
     "playful_hinglish": "Bulakar khali haath bheja?",
-    "verses": ["ch04:17"],
-    "hells": ["vaitarani"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:17",
+      "ch05:22"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
-    "why": "Promise-breakers stall midway to Yama (ch04:17). Vada = karz."
+    "why": "Promise-breakers stall midway to Yama (ch04:17). Vada = karz.",
+    "scholar_note": "ch05:22 → jackal"
   },
   {
     "id": "take-back-gift",
     "canon": "takes back what he gave",
     "playful_en": "Gift deke wapas manga?",
     "playful_hinglish": "Gift deke wapas le liya?",
-    "verses": ["ch04:18"],
-    "hells": ["vaitarani"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:18",
+      "ch05:46"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "yellow",
-    "why": "Gift-takers fall in the Vaitarani river (ch04:18). Daan wapas = dubki."
+    "why": "Gift-takers fall in the Vaitarani river (ch04:18). Daan wapas = dubki.",
+    "scholar_note": "ch05:46 → hell until the deluge"
   },
   {
     "id": "repent-gift",
     "canon": "repents of his gifts",
     "playful_en": "Daan deke pachtaye?",
     "playful_hinglish": "Daan ka ehsaan jataya?",
-    "verses": ["ch04:18"],
-    "hells": ["vaitarani"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:18"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "green",
     "why": "Repenters of gifts fall in Vaitarani (ch04:18). Diya so diya."
   },
@@ -323,9 +519,15 @@
     "canon": "takes away another's livelihood",
     "playful_en": "Kisi ki rozi cheeni?",
     "playful_hinglish": "Kisi ka rozgar kha gaye?",
-    "verses": ["ch04:18"],
-    "hells": ["vaitarani"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:18"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "yellow",
     "why": "Snatching livelihoods drops you in Vaitarani (ch04:18). Rozi pe laat = paap."
   },
@@ -334,9 +536,15 @@
     "canon": "hinders others making gifts",
     "playful_en": "Daan me roda atkaya?",
     "playful_hinglish": "Punya me break lagaya?",
-    "verses": ["ch04:18"],
-    "hells": ["vaitarani"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:18"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "green",
     "why": "Hinderers of gifts fall in Vaitarani (ch04:18). Daan-blocker."
   },
@@ -345,9 +553,15 @@
     "canon": "obstructs sacrifices",
     "playful_en": "Pooja me vighn dala?",
     "playful_hinglish": "Hawan me haddi bane?",
-    "verses": ["ch04:19"],
-    "hells": ["vaitarani"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:19"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "green",
     "why": "Obstructers of sacrifice fall in Vaitarani (ch04:19). Haddi mat bano."
   },
@@ -356,9 +570,15 @@
     "canon": "prevents the telling of stories",
     "playful_en": "Katha sunne se roka?",
     "playful_hinglish": "Dharm-katha band karwayi?",
-    "verses": ["ch04:19"],
-    "hells": ["vaitarani"],
-    "tags": ["bakwaas"],
+    "verses": [
+      "ch04:19"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
     "severity": "green",
     "why": "Preventers of storytelling fall in Vaitarani (ch04:19). Katha-blocker."
   },
@@ -367,9 +587,15 @@
     "canon": "removes field boundaries",
     "playful_en": "Khet ki medh hatayi?",
     "playful_hinglish": "Padosi ki zameen daba li?",
-    "verses": ["ch04:19"],
-    "hells": ["vaitarani"],
-    "tags": ["paisa"],
+    "verses": [
+      "ch04:19"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "paisa"
+    ],
     "severity": "green",
     "why": "Boundary-shifters fall in Vaitarani (ch04:19). Medh hilana = narak."
   },
@@ -378,9 +604,15 @@
     "canon": "ploughs up pastures",
     "playful_en": "Charagah jot daali?",
     "playful_hinglish": "Gaon ki gauchar kha gaye?",
-    "verses": ["ch04:19"],
-    "hells": ["vaitarani"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:19"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "green",
     "why": "Ploughers of pastures fall in Vaitarani (ch04:19). Gauchar-crook."
   },
@@ -389,20 +621,35 @@
     "canon": "covets another's wife",
     "playful_en": "Parayi aurat pe nazar?",
     "playful_hinglish": "Dusre ki biwi pe dil aaya?",
-    "verses": ["ch04:24"],
-    "hells": ["vaitarani"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:24",
+      "ch05:30"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
-    "why": "Coveters of others' wives fall in Vaitarani (ch04:24). Nazar sambhal ke."
+    "why": "Coveters of others' wives fall in Vaitarani (ch04:24). Nazar sambhal ke.",
+    "scholar_note": "ch05:30 → corrupt"
   },
   {
     "id": "abduct-wife",
     "canon": "abducts others' wives",
     "playful_en": "Kisi ki patni bhagayi?",
     "playful_hinglish": "Shaadishuda ko behkaya?",
-    "verses": ["ch04:24"],
-    "hells": ["vaitarani"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:24",
+      "ch05:37"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
     "why": "Abductors of others' wives fall in Vaitarani (ch04:24). Seedha dubki."
   },
@@ -411,9 +658,15 @@
     "canon": "slanders virtuous women",
     "playful_en": "Shareef pe tohmat lagayi?",
     "playful_hinglish": "Nek aurat ko badnaam kiya?",
-    "verses": ["ch04:24"],
-    "hells": ["vaitarani"],
-    "tags": ["bakwaas"],
+    "verses": [
+      "ch04:24"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
     "severity": "yellow",
     "why": "Slanderers of virtuous women fall in Vaitarani (ch04:24). Tohmat = dubki."
   },
@@ -422,9 +675,17 @@
     "canon": "bears false witness",
     "playful_en": "Jhoothi gawahi di?",
     "playful_hinglish": "Court me jhooth bola?",
-    "verses": ["ch04:28", "ch05:8"],
-    "hells": ["maharaurava-shalmali", "kumbhipaka"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:28",
+      "ch05:8"
+    ],
+    "hells": [
+      "maharaurava-shalmali",
+      "kumbhipaka"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "yellow",
     "why": "False witnesses get beaten at the silk-cotton tree (ch04:28)."
   },
@@ -433,9 +694,15 @@
     "canon": "performs false duties",
     "playful_en": "Farzi kaam ka daava?",
     "playful_hinglish": "Jhootha ohda jataya?",
-    "verses": ["ch04:28"],
-    "hells": ["maharaurava-shalmali"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:28"
+    ],
+    "hells": [
+      "maharaurava-shalmali"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "green",
     "why": "Performers of false duties face the tree (ch04:28). Farzi CV, asli dand."
   },
@@ -444,20 +711,34 @@
     "canon": "earns by cheating",
     "playful_en": "Dhokhe se kamaya?",
     "playful_hinglish": "Thagi se rozi kamayi?",
-    "verses": ["ch04:28"],
-    "hells": ["maharaurava-shalmali"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:28",
+      "ch05:23"
+    ],
+    "hells": [
+      "maharaurava-shalmali"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "green",
-    "why": "Cheating earners face the silk-cotton tree (ch04:28). Thagi ka tree-treatment."
+    "why": "Cheating earners face the silk-cotton tree (ch04:28). Thagi ka tree-treatment.",
+    "scholar_note": "ch05:23 cheats in selling → owl"
   },
   {
     "id": "live-by-thieving",
     "canon": "gains a livelihood by thieving",
     "playful_en": "Chori pe guzara?",
     "playful_hinglish": "Chori ko dhanda banaya?",
-    "verses": ["ch04:28"],
-    "hells": ["sanghata"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:28"
+    ],
+    "hells": [
+      "sanghata"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "green",
     "why": "Those living by thieving face beating (ch04:28). Chor-bazaar exit."
   },
@@ -466,9 +747,15 @@
     "canon": "cuts down big trees and forests",
     "playful_en": "Ped kaat diye?",
     "playful_hinglish": "Hari daali kaat di?",
-    "verses": ["ch04:29"],
-    "hells": ["maharaurava-shalmali"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:29"
+    ],
+    "hells": [
+      "maharaurava-shalmali"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "green",
     "why": "Tree-cutters get beaten at the tree (ch04:29). Irony, Yama-style."
   },
@@ -477,32 +764,852 @@
     "canon": "neglects vows and pilgrimages",
     "playful_en": "Vrat tod diya?",
     "playful_hinglish": "Kasam kha ke tod di?",
-    "verses": ["ch04:29"],
-    "hells": ["maharaurava-shalmali"],
-    "tags": ["kaam"],
+    "verses": [
+      "ch04:29"
+    ],
+    "hells": [
+      "maharaurava-shalmali"
+    ],
+    "tags": [
+      "kaam"
+    ],
     "severity": "green",
     "why": "Vow-breakers face the silk-cotton tree (ch04:29). Kasam-khaya, tree-saza."
   },
   {
     "id": "exploit-vulnerable",
-    "canon": "destroys the chastity of widows",
+    "canon": "exploits vulnerable women",
     "playful_en": "Majboor ka fayda uthaya?",
     "playful_hinglish": "Kamzor ka fayda uthaya?",
-    "verses": ["ch04:29"],
-    "hells": ["maharaurava-shalmali"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:29",
+      "ch04:40"
+    ],
+    "hells": [
+      "maharaurava-shalmali"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
-    "why": "Exploiters of the vulnerable face the tree (ch04:29). Warning-gated entry."
+    "why": "Exploiters of the vulnerable face the tree (ch04:29-40). Warning-gated."
   },
   {
     "id": "despise-husband",
     "canon": "despises her husband and thinks of another",
     "playful_en": "Pati se nafrat, paraye pe nazar?",
     "playful_hinglish": "Pati ko chhoda, paraye ko dekha?",
-    "verses": ["ch04:30"],
-    "hells": ["maharaurava-shalmali"],
-    "tags": ["dost"],
+    "verses": [
+      "ch04:30"
+    ],
+    "hells": [
+      "maharaurava-shalmali"
+    ],
+    "tags": [
+      "dost"
+    ],
     "severity": "yellow",
     "why": "Ch04:30 entry at the silk-cotton tree. Warning-gated, act-focused."
+  },
+  {
+    "id": "deny-dharma",
+    "canon": "denies dharma and breaks moral law",
+    "playful_en": "Dharam ko nakara?",
+    "playful_hinglish": "Niyam-kanoon sab bakwas?",
+    "verses": [
+      "ch04:32"
+    ],
+    "hells": [
+      "sanjivana"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
+    "severity": "yellow",
+    "why": "Deniers and law-breakers certainly go to hell (ch04:32). Niyam todo, ticket pao."
+  },
+  {
+    "id": "greedy-grasp",
+    "canon": "grasps from avarice, lost in sense-objects",
+    "playful_en": "Lalach me andhe?",
+    "playful_hinglish": "Lalach ne andha kar diya?",
+    "verses": [
+      "ch04:32"
+    ],
+    "hells": [
+      "avichi"
+    ],
+    "tags": [
+      "paisa"
+    ],
+    "severity": "yellow",
+    "why": "The avaricious, sense-lost, certainly go to hell (ch04:32). Lalach = loop."
+  },
+  {
+    "id": "fake-pious",
+    "canon": "plays the hypocrite, ungrateful to all",
+    "playful_en": "Dikhave ka dharmik?",
+    "playful_hinglish": "Upar sant, andar shaitan?",
+    "verses": [
+      "ch04:32"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
+    "severity": "green",
+    "why": "Hypocrites, the ungrateful, certainly go to hell (ch04:32). Dikhava detected."
+  },
+  {
+    "id": "feast-without-sharing",
+    "canon": "feasts without sharing — sweets, meals, or offerings",
+    "playful_en": "Akele kha liya?",
+    "playful_hinglish": "Bina baante sab kha gaye?",
+    "verses": [
+      "ch04:34",
+      "ch05:6",
+      "ch05:8",
+      "ch05:17"
+    ],
+    "hells": [
+      "kaka"
+    ],
+    "tags": [
+      "khana"
+    ],
+    "severity": "green",
+    "why": "Feasting while others wait sends you down (ch04:34). Baant ke khao.",
+    "scholar_note": "ch05:6 sweets → swollen-necked; ch05:8 meal-row → one-eyed; ch05:17 no offering → tiger"
+  },
+  {
+    "id": "block-road",
+    "canon": "blocks roads with posts and stones",
+    "playful_en": "Raste me roda atkaya?",
+    "playful_hinglish": "Sadak pe kabza kar liya?",
+    "verses": [
+      "ch04:35"
+    ],
+    "hells": [
+      "mahapathin"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "green",
+    "why": "Road-blockers certainly go to hell (ch04:35). Rasta roko, narak jao."
+  },
+  {
+    "id": "neglect-worship",
+    "canon": "worships no gods and no teachers",
+    "playful_en": "Na pooja, na pranam?",
+    "playful_hinglish": "Bhagwan ko yaad hi nahi kiya?",
+    "verses": [
+      "ch04:36"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
+    "severity": "green",
+    "why": "The self-indulgent non-worshippers go down (ch04:36). Thoda dhyaan kar lo."
+  },
+  {
+    "id": "unfaithful-bed",
+    "canon": "places another on the marriage bed",
+    "playful_en": "Rishte me bewafai?",
+    "playful_hinglish": "Shaadi me teesra le aaye?",
+    "verses": [
+      "ch04:37"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Bed-defilers fall from rank, praised by fools (ch04:37). Warning-gated."
+  },
+  {
+    "id": "quarrel-lover",
+    "canon": "loves quarrels and splits friends",
+    "playful_en": "Ladai ka shaukeen?",
+    "playful_hinglish": "Doston ko ladwana pasand?",
+    "verses": [
+      "ch04:39"
+    ],
+    "hells": [
+      "raurava"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Quarrel-lovers who split friends go to hell (ch04:39). Shanti, please."
+  },
+  {
+    "id": "ritual-intercourse",
+    "canon": "breaks the laws of sacred timing",
+    "playful_en": "Niyam-tithi todi?",
+    "playful_hinglish": "Mana dinon me maryada todi?",
+    "verses": [
+      "ch04:41"
+    ],
+    "hells": [
+      "kudmala"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "yellow",
+    "why": "Timing-transgressors certainly go to hell (ch04:41). Maryada matters."
+  },
+  {
+    "id": "litter-sacred",
+    "canon": "throws refuse in fire, water, or road",
+    "playful_en": "Kachra idhar-udhar phenka?",
+    "playful_hinglish": "Gandagi failayi sadak pe?",
+    "verses": [
+      "ch04:42"
+    ],
+    "hells": [
+      "putimrittika"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "green",
+    "why": "Refuse-throwers in fire and water go down (ch04:42). Swachh Yama Abhiyan."
+  },
+  {
+    "id": "weapon-maker",
+    "canon": "makes or sells swords and bows",
+    "playful_en": "Hathiyar banaye-bech?",
+    "playful_hinglish": "Talwar-bandook ka vyapar kiya?",
+    "verses": [
+      "ch04:43"
+    ],
+    "hells": [
+      "lohashanku",
+      "kalasutraka"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "yellow",
+    "why": "Makers and sellers of weapons go to hell (ch04:43). Arms-dealer exit."
+  },
+  {
+    "id": "shady-trade",
+    "canon": "trades in skins, hair, or poison",
+    "playful_en": "Khaal-zeher ka dhanda?",
+    "playful_hinglish": "Galat cheezon ka vyapar kiya?",
+    "verses": [
+      "ch04:44",
+      "ch05:10"
+    ],
+    "hells": [
+      "sanghata"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "yellow",
+    "why": "Dealers in skins, hair and poison go down (ch04:44). Shady stock.",
+    "scholar_note": "ch05:10 sells flesh → unlucky"
+  },
+  {
+    "id": "scorn-helpless",
+    "canon": "scorns the helpless, hates the good",
+    "playful_en": "Gareeb pe hansa?",
+    "playful_hinglish": "Bebas ka mazak udaya?",
+    "verses": [
+      "ch04:45"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Scorners of the helpless certainly go to hell (ch04:45). Daya rakho."
+  },
+  {
+    "id": "turn-away-guest",
+    "canon": "turns away hopeful guests unfed",
+    "playful_en": "Mehmaan ko bhaga diya?",
+    "playful_hinglish": "Darwaze se khali haath bheja?",
+    "verses": [
+      "ch04:46",
+      "ch05:22",
+      "ch05:44"
+    ],
+    "hells": [
+      "kaka"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "green",
+    "why": "Guest-turners with full pots go to hell (ch04:46). Atithi = dev.",
+    "scholar_note": "ch05:22 inhospitable → howling Fire-face; ch05:44 neglect → blind, poor"
+  },
+  {
+    "id": "distrust-all",
+    "canon": "suspects all creatures, deceives all",
+    "playful_en": "Sab pe shak kiya?",
+    "playful_hinglish": "Sabko dhokha, sab pe shak?",
+    "verses": [
+      "ch04:47"
+    ],
+    "hells": [
+      "ulu"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
+    "severity": "green",
+    "why": "The suspicious and deceitful go to hell (ch04:47). Owl sees you."
+  },
+  {
+    "id": "drop-vow-after-taking",
+    "canon": "takes vows, then casts them away",
+    "playful_en": "Kasam kha ke mukar gaye?",
+    "playful_hinglish": "Vrat leke beech me chhoda?",
+    "verses": [
+      "ch04:48"
+    ],
+    "hells": [
+      "maharaurava-shalmali"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "green",
+    "why": "Vow-takers who quit mid-way go down (ch04:48). Sankalp pakka rakho."
+  },
+  {
+    "id": "destroy-hopes",
+    "canon": "cuts friendship and destroys hopes",
+    "playful_en": "Umeed tod di?",
+    "playful_hinglish": "Dost ki aas tod di?",
+    "verses": [
+      "ch04:50",
+      "ch05:24"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Hope-destroyers certainly go to hell (ch04:50). Aas mat todo.",
+    "scholar_note": "ch05:24 destroys hopes → ruddy goose"
+  },
+  {
+    "id": "disrupt-wedding-procession",
+    "canon": "blocks weddings and pilgrim bands",
+    "playful_en": "Shaadi me tang adayee?",
+    "playful_hinglish": "Baraat rok di?",
+    "verses": [
+      "ch04:51",
+      "ch05:8"
+    ],
+    "hells": [
+      "sanghata"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Wedding-blockers dwell in no-return hell (ch04:51). Baraat jaane do.",
+    "scholar_note": "ch05:8 interferes with marriage → lipless"
+  },
+  {
+    "id": "arson",
+    "canon": "sets fire to house, village or wood",
+    "playful_en": "Aag lagayi?",
+    "playful_hinglish": "Ghar-jungle me aag lagayi?",
+    "verses": [
+      "ch04:52",
+      "ch05:10"
+    ],
+    "hells": [
+      "sampratapana",
+      "kumbhipaka"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "yellow",
+    "why": "Arsonists are baked in pits of fire (ch04:52). Aag se mat khelo.",
+    "scholar_note": "ch05:10 incendiary → bald"
+  },
+  {
+    "id": "betray-friend",
+    "canon": "betrays friends",
+    "playful_en": "Dost ko dhokha diya?",
+    "playful_hinglish": "Dost ka bharosa toda?",
+    "verses": [
+      "ch04:50",
+      "ch05:23"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Friend-betrayers certainly go to hell (ch04:50). Dosti me daga.",
+    "scholar_note": "ch05:23 deceives a friend → mountain-vulture"
+  },
+  {
+    "id": "destroy-well",
+    "canon": "destroys wells and tanks",
+    "playful_en": "Left the tap running?",
+    "playful_hinglish": "Paani barbaad kiya?",
+    "verses": [
+      "ch04:33"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "green",
+    "why": "Well-destroyers certainly go to hell (ch04:33). Jal hi jeevan hai."
+  },
+  {
+    "id": "murder-virgin",
+    "canon": "murders a virgin",
+    "playful_en": "Masoom ki jaan li?",
+    "playful_hinglish": "Nirdosh ko maar dala?",
+    "verses": [
+      "ch05:3"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Dark ch05:3 entry, kept with warning. Act-focused, never the person.",
+    "scholar_note": "ch05:3 → leprous, born outcaste"
+  },
+  {
+    "id": "illicit-liaison",
+    "canon": "indulges in illicit intercourse",
+    "playful_en": "Najayaz rishta?",
+    "playful_hinglish": "Chhup ke najayaz sambandh?",
+    "verses": [
+      "ch05:4"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Illicit liaisons mark the soul (ch05:4). Warning-gated entry.",
+    "scholar_note": "ch05:4 → eunuch"
+  },
+  {
+    "id": "covet-teacher-wife",
+    "canon": "covets the teacher's wife",
+    "playful_en": "Guru-patni pe nazar?",
+    "playful_hinglish": "Guru ke ghar niyat bigadi?",
+    "verses": [
+      "ch05:4",
+      "ch05:30"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Coveting the teacher's wife sinks deep (ch05:4,30). Guru-ghar maryada.",
+    "scholar_note": "ch05:4 diseased-skinned; ch05:30 chameleon"
+  },
+  {
+    "id": "eat-flesh",
+    "canon": "eats flesh and forbidden foods",
+    "playful_en": "Maans kha liya?",
+    "playful_hinglish": "Murg-mutton daba liya?",
+    "verses": [
+      "ch05:5",
+      "ch05:10"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "khana"
+    ],
+    "severity": "green",
+    "why": "Flesh-eaters redden toward hell (ch05:5). Veg Yama recommends.",
+    "scholar_note": "ch05:5 very red; ch05:10 eats others flesh → diseased"
+  },
+  {
+    "id": "insult-teacher",
+    "canon": "insults and threatens the teacher",
+    "playful_en": "Guru ko gaali di?",
+    "playful_hinglish": "Ustad se badtameezi ki?",
+    "verses": [
+      "ch05:7",
+      "ch05:21"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Teacher-insulters fall hard (ch05:7). Guru-shabd sambhal ke.",
+    "scholar_note": "ch05:7 proud insulter → epileptic"
+  },
+  {
+    "id": "steal-book",
+    "canon": "steals a book of knowledge",
+    "playful_en": "Kitab churayi?",
+    "playful_hinglish": "Library se kitab gayab?",
+    "verses": [
+      "ch05:8"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "green",
+    "why": "Book-thieves read toward darkness (ch05:8). Padhaku paap.",
+    "scholar_note": "ch05:8 → born blind"
+  },
+  {
+    "id": "habitual-liar",
+    "canon": "spreads lies and savours gossip",
+    "playful_en": "Jhooth ki factory?",
+    "playful_hinglish": "Afwaah failayi ya chabayi?",
+    "verses": [
+      "ch05:9"
+    ],
+    "hells": [
+      "ulu"
+    ],
+    "tags": [
+      "bakwaas"
+    ],
+    "severity": "green",
+    "why": "Liars stammer down; hearers go deaf (ch05:9). Owl hears all.",
+    "scholar_note": "ch05:9 liar → stammerer; listeners → deaf"
+  },
+  {
+    "id": "steal-gold",
+    "canon": "steals gold, jewels, or metal",
+    "playful_en": "Sona-chandi churaya?",
+    "playful_hinglish": "Gehne pe haath saaf?",
+    "verses": [
+      "ch05:11"
+    ],
+    "hells": [
+      "lohitoda"
+    ],
+    "tags": [
+      "paisa"
+    ],
+    "severity": "yellow",
+    "why": "Gold-thieves nail their own fate (ch05:11). Sona = sona-narak.",
+    "scholar_note": "ch05:11 gold → diseased nails; jewels → low caste; metal → poverty"
+  },
+  {
+    "id": "steal-food-line",
+    "canon": "steals food, water, herbs, or salt",
+    "playful_en": "Khana-masala churaya?",
+    "playful_hinglish": "Tiffin-masala gayab?",
+    "verses": [
+      "ch05:12",
+      "ch05:13",
+      "ch05:14"
+    ],
+    "hells": [
+      "kudmala"
+    ],
+    "tags": [
+      "khana"
+    ],
+    "severity": "green",
+    "why": "Petty food-thieves nibble toward rebirth (ch05:12-14). Tiffin-chor.",
+    "scholar_note": "ch05:12 food → rat, water → chataka-bird, poison → scorpion; ch05:13 veg → peacock, honey → gad-fly, salt → ant; ch05:14 flowers → monkey, shoes → sheep"
+  },
+  {
+    "id": "rob-travellers",
+    "canon": "robs caravans and hunts for sport",
+    "playful_en": "Raahgeer loota?",
+    "playful_hinglish": "Highway pe loot maar?",
+    "verses": [
+      "ch05:15"
+    ],
+    "hells": [
+      "mahapathin"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "yellow",
+    "why": "Highway robbers ride toward goat-hood (ch05:15). Rasta-lutera.",
+    "scholar_note": "ch05:15 → goat in a butcher's house"
+  },
+  {
+    "id": "suicide-poison",
+    "canon": "dies by drinking poison",
+    "playful_en": "Zeher se jaan di?",
+    "playful_hinglish": "Zeher pi liya tha?",
+    "verses": [
+      "ch05:16"
+    ],
+    "hells": [
+      "savisha",
+      "mahanirava"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Ch05:16 solemn-adjacent entry. If this feels close, talk to someone you trust.",
+    "scholar_note": "ch05:16 → black serpent"
+  },
+  {
+    "id": "lust-unrestrained",
+    "canon": "burns with unrestrained passion",
+    "playful_en": "Hawas me andha?",
+    "playful_hinglish": "Niyat bigad gayi?",
+    "verses": [
+      "ch05:16",
+      "ch05:31"
+    ],
+    "hells": [
+      "tapana"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "The unrestrained ride hot toward hell (ch05:16). Thanda karo.",
+    "scholar_note": "ch05:16 → elephant; ch05:31 lustful → horse; unnatural vice → village pig"
+  },
+  {
+    "id": "skip-prayers",
+    "canon": "skips prayers, botches rites, or sells them",
+    "playful_en": "Puja-path chhod diya?",
+    "playful_hinglish": "Sandhya-vandan bhool gaye?",
+    "verses": [
+      "ch05:18",
+      "ch05:19",
+      "ch05:20",
+      "ch05:32"
+    ],
+    "hells": [
+      "mahapathin"
+    ],
+    "tags": [
+      "kaam"
+    ],
+    "severity": "green",
+    "why": "Skipped prayers echo on the great path (ch05:18-20). Thoda jap kar lo.",
+    "scholar_note": "ch05:18 no gayatri → crane; ch05:19 unfit priest → hog; ch05:20 dunce → bull; ch05:32 hired priest → dog"
+  },
+  {
+    "id": "nag-inlaws",
+    "canon": "abuses in-laws and brews quarrels",
+    "playful_en": "Sasural me hungama?",
+    "playful_hinglish": "Saas-sasur se jhagda?",
+    "verses": [
+      "ch05:26"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Ch05:26 joke entry (user-kept). Saas-bahu serial adjourned.",
+    "scholar_note": "ch05:26 → leech"
+  },
+  {
+    "id": "scold-husband",
+    "canon": "scolds her husband",
+    "playful_en": "Partner pe chillaya?",
+    "playful_hinglish": "Ghar me hungama kiya?",
+    "verses": [
+      "ch05:26"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Ch05:26 joke entry (user-kept). Quarrels echo in the dark.",
+    "scholar_note": "ch05:26 → louse"
+  },
+  {
+    "id": "leave-husband-run",
+    "canon": "abandons husband, runs to another",
+    "playful_en": "Pati chhod, paraye sang?",
+    "playful_hinglish": "Shaadi tod, naya rishta?",
+    "verses": [
+      "ch05:27"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Ch05:27 joke entry (user-kept). Warning-gated.",
+    "scholar_note": "ch05:27 → flying-fox / house-lizard"
+  },
+  {
+    "id": "incest-kin",
+    "canon": "embraces one of his own family",
+    "playful_en": "Apno se maryada todi?",
+    "playful_hinglish": "Parivar me niyat bigadi?",
+    "verses": [
+      "ch05:28"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Lineage-breakers fall far (ch05:28). Warning-gated, act-focused.",
+    "scholar_note": "ch05:28 → hyena / porcupine"
+  },
+  {
+    "id": "lust-ascetic",
+    "canon": "lusts after an ascetic",
+    "playful_en": "Sanyasi pe niyat bigadi?",
+    "playful_hinglish": "Tapasvi ko behkaya?",
+    "verses": [
+      "ch05:29"
+    ],
+    "hells": [
+      "tamisra"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Ch05:29 entry. Warning-gated, act-focused.",
+    "scholar_note": "ch05:29 → desert fiend"
+  },
+  {
+    "id": "exploit-minor",
+    "canon": "consorts with an immature girl",
+    "playful_en": "",
+    "playful_hinglish": "",
+    "verses": [
+      "ch05:29"
+    ],
+    "hells": [
+      "kumbhipaka"
+    ],
+    "tags": [
+      "gambhir"
+    ],
+    "severity": "red",
+    "why": "Abuse of a minor goes to hell (ch05:29). Solemn entry, no jokes.",
+    "scholar_note": "ch05:29 → huge snake"
+  },
+  {
+    "id": "covet-friend-wife",
+    "canon": "covets the friend's wife",
+    "playful_en": "Dost ki biwi pe nazar?",
+    "playful_hinglish": "Yaar ke ghar niyat bigadi?",
+    "verses": [
+      "ch05:30"
+    ],
+    "hells": [
+      "vaitarani"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Friend's-wife coveters sink low (ch05:30). Yaari nibhao.",
+    "scholar_note": "ch05:30 → donkey"
+  },
+  {
+    "id": "kick-cow",
+    "canon": "strikes a cow or elder with the foot",
+    "playful_en": "Gau ko laat maari?",
+    "playful_hinglish": "Buzurg pe haath uthaya?",
+    "verses": [
+      "ch05:9"
+    ],
+    "hells": [
+      "sanghata"
+    ],
+    "tags": [
+      "dost"
+    ],
+    "severity": "yellow",
+    "why": "Foot-strikers of cows and elders limp down (ch05:9). Pair sambhal ke.",
+    "scholar_note": "ch05:9 → lame and deformed"
+  },
+  {
+    "id": "seize-gifted-land",
+    "canon": "seizes land given for support",
+    "playful_en": "Daan ki zameen hadpi?",
+    "playful_hinglish": "Mandir ki zameen daba li?",
+    "verses": [
+      "ch05:45"
+    ],
+    "hells": [
+      "andhatamisra"
+    ],
+    "tags": [
+      "paisa"
+    ],
+    "severity": "yellow",
+    "why": "Land-grabbers of gifted plots worm down (ch05:45). Zameen = zimmedari.",
+    "scholar_note": "ch05:45 60,000 years as a worm"
+  },
+  {
+    "id": "rob-entrusted-land",
+    "canon": "robs land he should protect",
+    "playful_en": "Bharose ki zameen khayi?",
+    "playful_hinglish": "Rakhi zameen bech khayi?",
+    "verses": [
+      "ch05:47",
+      "ch05:48"
+    ],
+    "hells": [
+      "andhatamisra"
+    ],
+    "tags": [
+      "paisa"
+    ],
+    "severity": "yellow",
+    "why": "Robbers of entrusted land fall with families (ch05:47). Amanat-khor.",
+    "scholar_note": "ch05:47 → lame dog; ch05:48 → ape/dog/monkey"
   }
 ]
