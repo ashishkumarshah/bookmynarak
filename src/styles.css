@@ -51,15 +51,23 @@ label.card span {
   font-weight: 600;
 }
 label.card div.muted,
-label.card .bmn-why {
+label.card .bmn-examples {
   flex-basis: 100%;
   margin-left: 34px;
 }
-/* #11 — why is decision text, normal ink (not muted) */
-.bmn-why {
-  color: var(--ink);
-  font-size: 1em;
+/* Everyday examples replace scholarly why — muted, compact */
+.bmn-examples {
+  color: var(--muted);
+  font-size: 0.9em;
   line-height: 1.5;
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+ul.bmn-examples {
+  list-style: disc;
+}
+p.bmn-examples {
+  padding-left: 0;
 }
 
 /* #4 — search full-width + chips flex */

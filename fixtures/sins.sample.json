@@ -31,7 +31,11 @@
       "paisa"
     ],
     "severity": "green",
-    "why": "Debt-dodgers walk the Way of Yama (ch04:7). Pay up before the noose."
+    "why": "Debt-dodgers walk the Way of Yama (ch04:7). Pay up before the noose.",
+    "examples": [
+      "Dost ke 500 wapas nahi kiye",
+      "UPI udhaar bhool gaye"
+    ]
   },
   {
     "id": "take-back-gift",
@@ -48,7 +52,11 @@
       "paisa"
     ],
     "severity": "yellow",
-    "why": "Gift-takers fall in the Vaitarani river (ch04:18). Daan wapas = dubki."
+    "why": "Gift-takers fall in the Vaitarani river (ch04:18). Daan wapas = dubki.",
+    "examples": [
+      "Diwali gift wapas manga",
+      "Diya hua phone le liya"
+    ]
   },
   {
     "id": "false-witness",
@@ -66,7 +74,11 @@
       "kaam"
     ],
     "severity": "yellow",
-    "why": "False witnesses get beaten at the silk-cotton tree (ch04:28)."
+    "why": "False witnesses get beaten at the silk-cotton tree (ch04:28).",
+    "examples": [
+      "Panchayat me jhooth bola",
+      "Office inquiry me galat bayaan diya"
+    ]
   },
   {
     "id": "steal-grain",
@@ -84,7 +96,11 @@
     ],
     "severity": "green",
     "why": "Grain theft is textbook paap (ch05:12). Mess with messing.",
-    "scholar_note": "ch05:12 steals grain → locust (rebirth, V2 easter egg)"
+    "scholar_note": "ch05:12 steals grain → locust (rebirth, V2 easter egg)",
+    "examples": [
+      "Ration ka anaaj churaya",
+      "Bhandare ka chawal uthaya"
+    ]
   },
   {
     "id": "destroy-well",
@@ -101,7 +117,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Well-destroyers certainly go to hell (ch04:33). Jal hi jeevan hai."
+    "why": "Well-destroyers certainly go to hell (ch04:33). Jal hi jeevan hai.",
+    "examples": [
+      "Public tap khula chhod diya",
+      "Tank ka paani behne diya"
+    ]
   },
   {
     "id": "scold-husband",
@@ -118,7 +138,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Ch05:26 joke entry (user-kept). Quarrels echo in the dark."
+    "why": "Ch05:26 joke entry (user-kept). Quarrels echo in the dark.",
+    "examples": [
+      "Partner pe chillaya",
+      "Ghar me roz hungama kiya"
+    ]
   },
   {
     "id": "murder-virgin",
@@ -135,7 +159,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Dark ch05:3 entry, kept with warning. Joke targets the act, never the person."
+    "why": "Dark ch05:3 entry, kept with warning. Joke targets the act, never the person.",
+    "examples": [
+      "Kamzor ko sataya",
+      "Nirdosh pe haath uthaya"
+    ]
   },
   {
     "id": "betray-friend",
@@ -152,7 +180,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Friend-betrayers certainly go to hell (ch04:50). Dosti me daga."
+    "why": "Friend-betrayers certainly go to hell (ch04:50). Dosti me daga.",
+    "examples": [
+      "Dost ka plan leak kiya",
+      "Secret crush sabko bataya"
+    ]
   },
   {
     "id": "neglect-parents",
@@ -169,6 +201,10 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Those who dishonour parents sink in Vaitarani (ch04:14). Call home."
+    "why": "Those who dishonour parents sink in Vaitarani (ch04:14). Call home.",
+    "examples": [
+      "Maa ko call back nahi kiya",
+      "Pitaji ki dawai bhul gaye"
+    ]
   }
 ]

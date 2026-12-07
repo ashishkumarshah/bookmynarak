@@ -140,7 +140,11 @@
     ],
     "severity": "yellow",
     "why": "Stealing the teacher's wealth leads to the Way (ch04:6). Dakshina, not loot.",
-    "scholar_note": "ch05:38-40 brahmin wealth afflicts seven generations"
+    "scholar_note": "ch05:38-40 brahmin wealth afflicts seven generations",
+    "examples": [
+      "Guru dakshina rok li",
+      "Coaching fee me bahana banaya"
+    ]
   },
   {
     "id": "steal-temple-property",
@@ -157,7 +161,11 @@
       "paisa"
     ],
     "severity": "yellow",
-    "why": "Temple-property theft walks the Way of Yama (ch04:6). Prasad, not property."
+    "why": "Temple-property theft walks the Way of Yama (ch04:6). Prasad, not property.",
+    "examples": [
+      "Mandir chanda kharch kar liya",
+      "Prasad ke paise se chai pi li"
+    ]
   },
   {
     "id": "steal-women-possessions",
@@ -174,7 +182,11 @@
       "paisa"
     ],
     "severity": "yellow",
-    "why": "Taking women's possessions goes on the Way (ch04:6). Haq marna = paap."
+    "why": "Taking women's possessions goes on the Way (ch04:6). Haq marna = paap.",
+    "examples": [
+      "Behen ka gift bech diya",
+      "Maa ke gehne chhupa liye"
+    ]
   },
   {
     "id": "steal-children-possessions",
@@ -191,7 +203,11 @@
       "paisa"
     ],
     "severity": "yellow",
-    "why": "Stealing children's things walks the Way (ch04:6). Chhota haath, bada paap."
+    "why": "Stealing children's things walks the Way (ch04:6). Chhota haath, bada paap.",
+    "examples": [
+      "Bacche ki piggy-bank khol li",
+      "Bhanje ka gift rakh liya"
+    ]
   },
   {
     "id": "repay-debt-no",
@@ -208,7 +224,11 @@
       "paisa"
     ],
     "severity": "green",
-    "why": "Debt-dodgers walk the Way of Yama (ch04:7). Pay up before the noose."
+    "why": "Debt-dodgers walk the Way of Yama (ch04:7). Pay up before the noose.",
+    "examples": [
+      "Dost ke 500 wapas nahi kiye",
+      "UPI udhaar bhool gaye"
+    ]
   },
   {
     "id": "misappropriate-deposit",
@@ -227,7 +247,11 @@
     ],
     "severity": "yellow",
     "why": "Misappropriating deposits walks the Way (ch04:7). Amanat me khayanat.",
-    "scholar_note": "ch05:37 → brahmin-fiend"
+    "scholar_note": "ch05:37 → brahmin-fiend",
+    "examples": [
+      "Dost ke rakhe paise kharch kiye",
+      "Flat deposit wapas nahi diya"
+    ]
   },
   {
     "id": "betray-confidence",
@@ -244,7 +268,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Betrayers of confidence go on the Way (ch04:7). Raazdaar nahi, gaddar."
+    "why": "Betrayers of confidence go on the Way (ch04:7). Raazdaar nahi, gaddar.",
+    "examples": [
+      "Dost ka secret group me bola",
+      "Personal chat ka screenshot bheja"
+    ]
   },
   {
     "id": "kill-poison-food",
@@ -262,7 +290,11 @@
     ],
     "severity": "yellow",
     "why": "Killers by poisoned food walk the Way (ch04:7). Straight to Kumbhipaka.",
-    "scholar_note": "ch05:10 → insane"
+    "scholar_note": "ch05:10 → insane",
+    "examples": [
+      "Milavati khana becha",
+      "Expiry khana chhupake khilaya"
+    ]
   },
   {
     "id": "depreciate-merit",
@@ -279,7 +311,11 @@
       "bakwaas"
     ],
     "severity": "green",
-    "why": "Fault-seizers who depreciate merit walk the Way (ch04:8). Ninda = ticket."
+    "why": "Fault-seizers who depreciate merit walk the Way (ch04:8). Ninda = ticket.",
+    "examples": [
+      "Mehnati ko credit nahi diya",
+      "Junior ki tareef me taana mara"
+    ]
   },
   {
     "id": "turn-from-good",
@@ -296,7 +332,11 @@
       "dost"
     ],
     "severity": "green",
-    "why": "Those attached to the wicked walk the Way (ch04:8). Sangat ka asar."
+    "why": "Those attached to the wicked walk the Way (ch04:8). Sangat ka asar.",
+    "examples": [
+      "Achche dost chhod galat gang pakdi",
+      "Padhne walo se door ho gaye"
+    ]
   },
   {
     "id": "despise-pilgrimage",
@@ -313,7 +353,11 @@
       "bakwaas"
     ],
     "severity": "green",
-    "why": "Despisers of pilgrimage walk the Way (ch04:9). Teerth pe taana = paap."
+    "why": "Despisers of pilgrimage walk the Way (ch04:9). Teerth pe taana = paap.",
+    "examples": [
+      "Teerth pe jaake mazak udaya",
+      "Yatra walo ko taana mara"
+    ]
   },
   {
     "id": "disparage-vedas",
@@ -332,7 +376,11 @@
     ],
     "severity": "yellow",
     "why": "Disparagers of the Vedas walk the Way (ch04:9). Granth ka ghamand nahi.",
-    "scholar_note": "ch05:7 → jaundiced"
+    "scholar_note": "ch05:7 → jaundiced",
+    "examples": [
+      "Granth ko bakwas bola",
+      "Pooja-path ka mazak udaya"
+    ]
   },
   {
     "id": "elated-at-misery",
@@ -349,7 +397,11 @@
       "bakwaas"
     ],
     "severity": "green",
-    "why": "Those elated at misery walk the Way (ch04:10). Schadenfreude, Sanskrit edition."
+    "why": "Those elated at misery walk the Way (ch04:10). Schadenfreude, Sanskrit edition.",
+    "examples": [
+      "Fail hone pe khush hue",
+      "Padosi ka nuksan dekh hansa"
+    ]
   },
   {
     "id": "evil-speech",
@@ -366,7 +418,11 @@
       "bakwaas"
     ],
     "severity": "green",
-    "why": "Evil-speakers walk the Way of Yama (ch04:10). Kadwi boli, kadwa phal."
+    "why": "Evil-speakers walk the Way of Yama (ch04:10). Kadwi boli, kadwa phal.",
+    "examples": [
+      "Roz taane maare",
+      "Kadvi boli me baat ki"
+    ]
   },
   {
     "id": "ignore-counsel",
@@ -383,7 +439,11 @@
       "bakwaas"
     ],
     "severity": "green",
-    "why": "Those deaf to counsel walk the Way (ch04:11). Sunna bhi punya hai."
+    "why": "Those deaf to counsel walk the Way (ch04:11). Sunna bhi punya hai.",
+    "examples": [
+      "Maa-baap ki salah ignore ki",
+      "Mentor ki advice suni nahi"
+    ]
   },
   {
     "id": "neglect-parents",
@@ -402,7 +462,11 @@
     ],
     "severity": "yellow",
     "why": "Those who dishonour parents sink in Vaitarani (ch04:14). Call home.",
-    "scholar_note": "ch05:25 hater of parents → destroyed in womb"
+    "scholar_note": "ch05:25 hater of parents → destroyed in womb",
+    "examples": [
+      "Maa ko call back nahi kiya",
+      "Pitaji ki dawai bhul gaye"
+    ]
   },
   {
     "id": "dishonour-teacher",
@@ -421,7 +485,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Dishonouring teachers sinks you in Vaitarani (ch04:14). Guru sambhal ke."
+    "why": "Dishonouring teachers sinks you in Vaitarani (ch04:14). Guru sambhal ke.",
+    "examples": [
+      "Teacher se badtameezi ki",
+      "Class me guru ka mazak udaya"
+    ]
   },
   {
     "id": "abandon-wife",
@@ -440,7 +508,11 @@
     ],
     "severity": "yellow",
     "why": "Abandoners of faithful wives fall in Vaitarani (ch04:15). Saat phere yaad?",
-    "scholar_note": "ch05:24 → ruddy goose"
+    "scholar_note": "ch05:24 → ruddy goose",
+    "examples": [
+      "Mushkil me saathi chhod diya",
+      "Zimmedari se bhaag gaye"
+    ]
   },
   {
     "id": "ascribe-evil-good",
@@ -457,7 +529,11 @@
       "bakwaas"
     ],
     "severity": "yellow",
-    "why": "Those who malign the good fall in Vaitarani (ch04:16). Daag = dubki."
+    "why": "Those who malign the good fall in Vaitarani (ch04:16). Daag = dubki.",
+    "examples": [
+      "Seedhe bande pe ilzaam lagaya",
+      "Mehnati ko chor bola"
+    ]
   },
   {
     "id": "break-promise",
@@ -476,7 +552,11 @@
     ],
     "severity": "yellow",
     "why": "Promise-breakers stall midway to Yama (ch04:17). Vada = karz.",
-    "scholar_note": "ch05:22 → jackal"
+    "scholar_note": "ch05:22 → jackal",
+    "examples": [
+      "Vada karke party me nahi aaye",
+      "Madad bolke gayab ho gaye"
+    ]
   },
   {
     "id": "take-back-gift",
@@ -495,7 +575,11 @@
     ],
     "severity": "yellow",
     "why": "Gift-takers fall in the Vaitarani river (ch04:18). Daan wapas = dubki.",
-    "scholar_note": "ch05:46 → hell until the deluge"
+    "scholar_note": "ch05:46 → hell until the deluge",
+    "examples": [
+      "Diwali gift wapas manga",
+      "Diya hua phone le liya"
+    ]
   },
   {
     "id": "repent-gift",
@@ -512,7 +596,11 @@
       "paisa"
     ],
     "severity": "green",
-    "why": "Repenters of gifts fall in Vaitarani (ch04:18). Diya so diya."
+    "why": "Repenters of gifts fall in Vaitarani (ch04:18). Diya so diya.",
+    "examples": [
+      "Daan deke sabko jataya",
+      "Madad karke ehsaan ginaya"
+    ]
   },
   {
     "id": "take-livelihood",
@@ -529,7 +617,11 @@
       "kaam"
     ],
     "severity": "yellow",
-    "why": "Snatching livelihoods drops you in Vaitarani (ch04:18). Rozi pe laat = paap."
+    "why": "Snatching livelihoods drops you in Vaitarani (ch04:18). Rozi pe laat = paap.",
+    "examples": [
+      "Mazdoor ki dihaadi kaat li",
+      "Vendor ka payment rok diya"
+    ]
   },
   {
     "id": "hinder-gift",
@@ -546,7 +638,11 @@
       "paisa"
     ],
     "severity": "green",
-    "why": "Hinderers of gifts fall in Vaitarani (ch04:18). Daan-blocker."
+    "why": "Hinderers of gifts fall in Vaitarani (ch04:18). Daan-blocker.",
+    "examples": [
+      "Daan-pet me haath roka",
+      "Blood donation se mana kiya"
+    ]
   },
   {
     "id": "obstruct-sacrifice",
@@ -563,7 +659,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Obstructers of sacrifice fall in Vaitarani (ch04:19). Haddi mat bano."
+    "why": "Obstructers of sacrifice fall in Vaitarani (ch04:19). Haddi mat bano.",
+    "examples": [
+      "Pooja me shor machaya",
+      "Hawan me baar-baar tok diya"
+    ]
   },
   {
     "id": "prevent-stories",
@@ -580,7 +680,11 @@
       "bakwaas"
     ],
     "severity": "green",
-    "why": "Preventers of storytelling fall in Vaitarani (ch04:19). Katha-blocker."
+    "why": "Preventers of storytelling fall in Vaitarani (ch04:19). Katha-blocker.",
+    "examples": [
+      "Dadi ki kahani me taang adayee",
+      "Katha me phone bajate rahe"
+    ]
   },
   {
     "id": "remove-field-boundary",
@@ -597,7 +701,11 @@
       "paisa"
     ],
     "severity": "green",
-    "why": "Boundary-shifters fall in Vaitarani (ch04:19). Medh hilana = narak."
+    "why": "Boundary-shifters fall in Vaitarani (ch04:19). Medh hilana = narak.",
+    "examples": [
+      "Khet ki medh aage badhayi",
+      "Plot ka pole khisaka diya"
+    ]
   },
   {
     "id": "plough-pasture",
@@ -614,7 +722,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Ploughers of pastures fall in Vaitarani (ch04:19). Gauchar-crook."
+    "why": "Ploughers of pastures fall in Vaitarani (ch04:19). Gauchar-crook.",
+    "examples": [
+      "Gaon ki gauchar pe kabza kiya",
+      "Park me gaadi ada di"
+    ]
   },
   {
     "id": "covet-king-wife",
@@ -633,7 +745,11 @@
     ],
     "severity": "yellow",
     "why": "Coveters of others' wives fall in Vaitarani (ch04:24). Nazar sambhal ke.",
-    "scholar_note": "ch05:30 → corrupt"
+    "scholar_note": "ch05:30 → corrupt",
+    "examples": [
+      "Dusre ke rishte pe nazar rakhi",
+      "Shaadishuda ko DM kiya"
+    ]
   },
   {
     "id": "abduct-wife",
@@ -651,7 +767,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Abductors of others' wives fall in Vaitarani (ch04:24). Seedha dubki."
+    "why": "Abductors of others' wives fall in Vaitarani (ch04:24). Seedha dubki.",
+    "examples": [
+      "Shaadishuda ko behkaya",
+      "Paraye ghar me daraar dali"
+    ]
   },
   {
     "id": "slander-virtuous",
@@ -668,7 +788,11 @@
       "bakwaas"
     ],
     "severity": "yellow",
-    "why": "Slanderers of virtuous women fall in Vaitarani (ch04:24). Tohmat = dubki."
+    "why": "Slanderers of virtuous women fall in Vaitarani (ch04:24). Tohmat = dubki.",
+    "examples": [
+      "Shareef pe afwaah udayi",
+      "Bina saboot ilzaam lagaya"
+    ]
   },
   {
     "id": "false-witness",
@@ -687,7 +811,11 @@
       "kaam"
     ],
     "severity": "yellow",
-    "why": "False witnesses get beaten at the silk-cotton tree (ch04:28)."
+    "why": "False witnesses get beaten at the silk-cotton tree (ch04:28).",
+    "examples": [
+      "Panchayat me jhooth bola",
+      "Office inquiry me galat bayaan diya"
+    ]
   },
   {
     "id": "false-duty",
@@ -704,7 +832,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Performers of false duties face the tree (ch04:28). Farzi CV, asli dand."
+    "why": "Performers of false duties face the tree (ch04:28). Farzi CV, asli dand.",
+    "examples": [
+      "Kaam kiye bina report banayi",
+      "Farzi attendance lagayi"
+    ]
   },
   {
     "id": "earn-cheating",
@@ -723,7 +855,11 @@
     ],
     "severity": "green",
     "why": "Cheating earners face the silk-cotton tree (ch04:28). Thagi ka tree-treatment.",
-    "scholar_note": "ch05:23 cheats in selling → owl"
+    "scholar_note": "ch05:23 cheats in selling → owl",
+    "examples": [
+      "Nakli bill banaya",
+      "Customer se zyada vasula"
+    ]
   },
   {
     "id": "live-by-thieving",
@@ -740,7 +876,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Those living by thieving face beating (ch04:28). Chor-bazaar exit."
+    "why": "Those living by thieving face beating (ch04:28). Chor-bazaar exit.",
+    "examples": [
+      "Chori ka maal becha",
+      "Chori ko dhanda banaya"
+    ]
   },
   {
     "id": "cut-trees",
@@ -757,7 +897,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Tree-cutters get beaten at the tree (ch04:29). Irony, Yama-style."
+    "why": "Tree-cutters get beaten at the tree (ch04:29). Irony, Yama-style.",
+    "examples": [
+      "Society ka ped katwaya",
+      "Hari daali bech di"
+    ]
   },
   {
     "id": "neglect-vow",
@@ -774,7 +918,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Vow-breakers face the silk-cotton tree (ch04:29). Kasam-khaya, tree-saza."
+    "why": "Vow-breakers face the silk-cotton tree (ch04:29). Kasam-khaya, tree-saza.",
+    "examples": [
+      "Vrat leke tod diya",
+      "Kasam kha ke bhool gaye"
+    ]
   },
   {
     "id": "exploit-vulnerable",
@@ -792,7 +940,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Exploiters of the vulnerable face the tree (ch04:29-40). Warning-gated."
+    "why": "Exploiters of the vulnerable face the tree (ch04:29-40). Warning-gated.",
+    "examples": [
+      "Majboor se zyada kaam karaya",
+      "Naye intern ka credit le liya"
+    ]
   },
   {
     "id": "despise-husband",
@@ -809,7 +961,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Ch04:30 entry at the silk-cotton tree. Warning-gated, act-focused."
+    "why": "Ch04:30 entry at the silk-cotton tree. Warning-gated, act-focused.",
+    "examples": [
+      "Partner se roz taana mara",
+      "Sabke saamne apmaan kiya"
+    ]
   },
   {
     "id": "deny-dharma",
@@ -826,7 +982,11 @@
       "bakwaas"
     ],
     "severity": "yellow",
-    "why": "Deniers and law-breakers certainly go to hell (ch04:32). Niyam todo, ticket pao."
+    "why": "Deniers and law-breakers certainly go to hell (ch04:32). Niyam todo, ticket pao.",
+    "examples": [
+      "Niyam sab bakwas bola",
+      "Kanoon todke fakr jataya"
+    ]
   },
   {
     "id": "greedy-grasp",
@@ -843,7 +1003,11 @@
       "paisa"
     ],
     "severity": "yellow",
-    "why": "The avaricious, sense-lost, certainly go to hell (ch04:32). Lalach = loop."
+    "why": "The avaricious, sense-lost, certainly go to hell (ch04:32). Lalach = loop.",
+    "examples": [
+      "Discount ke liye dhakka diya",
+      "Free sample dabba bhar liya"
+    ]
   },
   {
     "id": "fake-pious",
@@ -860,7 +1024,11 @@
       "bakwaas"
     ],
     "severity": "green",
-    "why": "Hypocrites, the ungrateful, certainly go to hell (ch04:32). Dikhava detected."
+    "why": "Hypocrites, the ungrateful, certainly go to hell (ch04:32). Dikhava detected.",
+    "examples": [
+      "Selfie ke liye daan diya",
+      "Mandir me dikhawa kiya"
+    ]
   },
   {
     "id": "feast-without-sharing",
@@ -881,7 +1049,11 @@
     ],
     "severity": "green",
     "why": "Feasting while others wait sends you down (ch04:34). Baant ke khao.",
-    "scholar_note": "ch05:6 sweets → swollen-necked; ch05:8 meal-row → one-eyed; ch05:17 no offering → tiger"
+    "scholar_note": "ch05:6 sweets → swollen-necked; ch05:8 meal-row → one-eyed; ch05:17 no offering → tiger",
+    "examples": [
+      "Akele pizza kha liya",
+      "Mithai dabba chhupa liya"
+    ]
   },
   {
     "id": "block-road",
@@ -898,7 +1070,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Road-blockers certainly go to hell (ch04:35). Rasta roko, narak jao."
+    "why": "Road-blockers certainly go to hell (ch04:35). Rasta roko, narak jao.",
+    "examples": [
+      "Gali me bike ada di",
+      "Shaadi me rasta rok diya"
+    ]
   },
   {
     "id": "neglect-worship",
@@ -915,7 +1091,11 @@
       "bakwaas"
     ],
     "severity": "green",
-    "why": "The self-indulgent non-worshippers go down (ch04:36). Thoda dhyaan kar lo."
+    "why": "The self-indulgent non-worshippers go down (ch04:36). Thoda dhyaan kar lo.",
+    "examples": [
+      "Na diya, na pranam kiya",
+      "Tyoharon pe pooja skip ki"
+    ]
   },
   {
     "id": "unfaithful-bed",
@@ -932,7 +1112,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Bed-defilers fall from rank, praised by fools (ch04:37). Warning-gated."
+    "why": "Bed-defilers fall from rank, praised by fools (ch04:37). Warning-gated.",
+    "examples": [
+      "Rishte me bewafai ki",
+      "Shaadi ke bahar rishta rakha"
+    ]
   },
   {
     "id": "quarrel-lover",
@@ -949,7 +1133,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Quarrel-lovers who split friends go to hell (ch04:39). Shanti, please."
+    "why": "Quarrel-lovers who split friends go to hell (ch04:39). Shanti, please.",
+    "examples": [
+      "Doston ko aapas me ladwaya",
+      "Group me aag lagayi"
+    ]
   },
   {
     "id": "ritual-intercourse",
@@ -966,7 +1154,11 @@
       "kaam"
     ],
     "severity": "yellow",
-    "why": "Timing-transgressors certainly go to hell (ch04:41). Maryada matters."
+    "why": "Timing-transgressors certainly go to hell (ch04:41). Maryada matters.",
+    "examples": [
+      "Vrat wale din maryada todi",
+      "Mana dinon ke niyam tode"
+    ]
   },
   {
     "id": "litter-sacred",
@@ -983,7 +1175,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Refuse-throwers in fire and water go down (ch04:42). Swachh Yama Abhiyan."
+    "why": "Refuse-throwers in fire and water go down (ch04:42). Swachh Yama Abhiyan.",
+    "examples": [
+      "Sadak pe kachra phenka",
+      "Nadi me plastic dala"
+    ]
   },
   {
     "id": "weapon-maker",
@@ -1001,7 +1197,11 @@
       "kaam"
     ],
     "severity": "yellow",
-    "why": "Makers and sellers of weapons go to hell (ch04:43). Arms-dealer exit."
+    "why": "Makers and sellers of weapons go to hell (ch04:43). Arms-dealer exit.",
+    "examples": [
+      "Hathiyar beche",
+      "Chaku-tamacha supply kiya"
+    ]
   },
   {
     "id": "shady-trade",
@@ -1020,7 +1220,11 @@
     ],
     "severity": "yellow",
     "why": "Dealers in skins, hair and poison go down (ch04:44). Shady stock.",
-    "scholar_note": "ch05:10 sells flesh → unlucky"
+    "scholar_note": "ch05:10 sells flesh → unlucky",
+    "examples": [
+      "Nakli dawai bechi",
+      "Milavati masala becha"
+    ]
   },
   {
     "id": "scorn-helpless",
@@ -1037,7 +1241,11 @@
       "dost"
     ],
     "severity": "yellow",
-    "why": "Scorners of the helpless certainly go to hell (ch04:45). Daya rakho."
+    "why": "Scorners of the helpless certainly go to hell (ch04:45). Daya rakho.",
+    "examples": [
+      "Gareeb ka mazak udaya",
+      "Bheekh mange pe taana mara"
+    ]
   },
   {
     "id": "turn-away-guest",
@@ -1057,7 +1265,11 @@
     ],
     "severity": "green",
     "why": "Guest-turners with full pots go to hell (ch04:46). Atithi = dev.",
-    "scholar_note": "ch05:22 inhospitable → howling Fire-face; ch05:44 neglect → blind, poor"
+    "scholar_note": "ch05:22 inhospitable → howling Fire-face; ch05:44 neglect → blind, poor",
+    "examples": [
+      "Mehmaan ko chai tak nahi puchi",
+      "Darwaze se bhookha bhej diya"
+    ]
   },
   {
     "id": "distrust-all",
@@ -1074,7 +1286,11 @@
       "bakwaas"
     ],
     "severity": "green",
-    "why": "The suspicious and deceitful go to hell (ch04:47). Owl sees you."
+    "why": "The suspicious and deceitful go to hell (ch04:47). Owl sees you.",
+    "examples": [
+      "Sab pe shak kiya",
+      "Har dost ko dhokebaaz samjha"
+    ]
   },
   {
     "id": "drop-vow-after-taking",
@@ -1091,7 +1307,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Vow-takers who quit mid-way go down (ch04:48). Sankalp pakka rakho."
+    "why": "Vow-takers who quit mid-way go down (ch04:48). Sankalp pakka rakho.",
+    "examples": [
+      "Gym sankalp 2 din me toda",
+      "Padhai ka vrat chhod diya"
+    ]
   },
   {
     "id": "destroy-hopes",
@@ -1110,7 +1330,11 @@
     ],
     "severity": "yellow",
     "why": "Hope-destroyers certainly go to hell (ch04:50). Aas mat todo.",
-    "scholar_note": "ch05:24 destroys hopes → ruddy goose"
+    "scholar_note": "ch05:24 destroys hopes → ruddy goose",
+    "examples": [
+      "Interview wale ko galat info di",
+      "Bacche ka sapna tod diya"
+    ]
   },
   {
     "id": "disrupt-wedding-procession",
@@ -1129,7 +1353,11 @@
     ],
     "severity": "yellow",
     "why": "Wedding-blockers dwell in no-return hell (ch04:51). Baraat jaane do.",
-    "scholar_note": "ch05:8 interferes with marriage → lipless"
+    "scholar_note": "ch05:8 interferes with marriage → lipless",
+    "examples": [
+      "Baraat me hungama kiya",
+      "Shaadi walo ka DJ band karwaya"
+    ]
   },
   {
     "id": "arson",
@@ -1149,7 +1377,11 @@
     ],
     "severity": "yellow",
     "why": "Arsonists are baked in pits of fire (ch04:52). Aag se mat khelo.",
-    "scholar_note": "ch05:10 incendiary → bald"
+    "scholar_note": "ch05:10 incendiary → bald",
+    "examples": [
+      "Kachre me aag laga di",
+      "Sukhe patte jala diye"
+    ]
   },
   {
     "id": "betray-friend",
@@ -1168,7 +1400,11 @@
     ],
     "severity": "yellow",
     "why": "Friend-betrayers certainly go to hell (ch04:50). Dosti me daga.",
-    "scholar_note": "ch05:23 deceives a friend → mountain-vulture"
+    "scholar_note": "ch05:23 deceives a friend → mountain-vulture",
+    "examples": [
+      "Dost ka plan leak kiya",
+      "Secret crush sabko bataya"
+    ]
   },
   {
     "id": "destroy-well",
@@ -1185,7 +1421,11 @@
       "kaam"
     ],
     "severity": "green",
-    "why": "Well-destroyers certainly go to hell (ch04:33). Jal hi jeevan hai."
+    "why": "Well-destroyers certainly go to hell (ch04:33). Jal hi jeevan hai.",
+    "examples": [
+      "Public tap khula chhod diya",
+      "Tank ka paani behne diya"
+    ]
   },
   {
     "id": "murder-virgin",
@@ -1203,7 +1443,11 @@
     ],
     "severity": "yellow",
     "why": "Dark ch05:3 entry, kept with warning. Act-focused, never the person.",
-    "scholar_note": "ch05:3 → leprous, born outcaste"
+    "scholar_note": "ch05:3 → leprous, born outcaste",
+    "examples": [
+      "Kamzor ko sataya",
+      "Nirdosh pe haath uthaya"
+    ]
   },
   {
     "id": "illicit-liaison",
@@ -1221,7 +1465,11 @@
     ],
     "severity": "yellow",
     "why": "Illicit liaisons mark the soul (ch05:4). Warning-gated entry.",
-    "scholar_note": "ch05:4 → eunuch"
+    "scholar_note": "ch05:4 → eunuch",
+    "examples": [
+      "Chhup ke najayaz rishta rakha",
+      "Shaadi ke bahar chakkar chalaya"
+    ]
   },
   {
     "id": "covet-teacher-wife",
@@ -1240,7 +1488,11 @@
     ],
     "severity": "yellow",
     "why": "Coveting the teacher's wife sinks deep (ch05:4,30). Guru-ghar maryada.",
-    "scholar_note": "ch05:4 diseased-skinned; ch05:30 chameleon"
+    "scholar_note": "ch05:4 diseased-skinned; ch05:30 chameleon",
+    "examples": [
+      "Guru ke ghar galat niyat rakhi",
+      "Ustad ke parivar pe nazar rakhi"
+    ]
   },
   {
     "id": "eat-flesh",
@@ -1259,7 +1511,11 @@
     ],
     "severity": "green",
     "why": "Flesh-eaters redden toward hell (ch05:5). Veg Yama recommends.",
-    "scholar_note": "ch05:5 very red; ch05:10 eats others flesh → diseased"
+    "scholar_note": "ch05:5 very red; ch05:10 eats others flesh → diseased",
+    "examples": [
+      "Sawan me non-veg khaya",
+      "Vrat me mutton daba liya"
+    ]
   },
   {
     "id": "insult-teacher",
@@ -1278,7 +1534,11 @@
     ],
     "severity": "yellow",
     "why": "Teacher-insulters fall hard (ch05:7). Guru-shabd sambhal ke.",
-    "scholar_note": "ch05:7 proud insulter → epileptic"
+    "scholar_note": "ch05:7 proud insulter → epileptic",
+    "examples": [
+      "Sir ko palat ke gaali di",
+      "Madam ka naam bigad diya"
+    ]
   },
   {
     "id": "steal-book",
@@ -1296,7 +1556,11 @@
     ],
     "severity": "green",
     "why": "Book-thieves read toward darkness (ch05:8). Padhaku paap.",
-    "scholar_note": "ch05:8 → born blind"
+    "scholar_note": "ch05:8 → born blind",
+    "examples": [
+      "Library kitab wapas nahi ki",
+      "Dost ki notes leke gayab"
+    ]
   },
   {
     "id": "habitual-liar",
@@ -1314,7 +1578,11 @@
     ],
     "severity": "green",
     "why": "Liars stammer down; hearers go deaf (ch05:9). Owl hears all.",
-    "scholar_note": "ch05:9 liar → stammerer; listeners → deaf"
+    "scholar_note": "ch05:9 liar → stammerer; listeners → deaf",
+    "examples": [
+      "Roz nayi kahani banayi",
+      "Group me afwaah failayi"
+    ]
   },
   {
     "id": "steal-gold",
@@ -1332,7 +1600,11 @@
     ],
     "severity": "yellow",
     "why": "Gold-thieves nail their own fate (ch05:11). Sona = sona-narak.",
-    "scholar_note": "ch05:11 gold → diseased nails; jewels → low caste; metal → poverty"
+    "scholar_note": "ch05:11 gold → diseased nails; jewels → low caste; metal → poverty",
+    "examples": [
+      "Maa ka gehna bech diya",
+      "Dost ki chain rakh li"
+    ]
   },
   {
     "id": "steal-food-line",
@@ -1352,7 +1624,11 @@
     ],
     "severity": "green",
     "why": "Petty food-thieves nibble toward rebirth (ch05:12-14). Tiffin-chor.",
-    "scholar_note": "ch05:12 food → rat, water → chataka-bird, poison → scorpion; ch05:13 veg → peacock, honey → gad-fly, salt → ant; ch05:14 flowers → monkey, shoes → sheep"
+    "scholar_note": "ch05:12 food → rat, water → chataka-bird, poison → scorpion; ch05:13 veg → peacock, honey → gad-fly, salt → ant; ch05:14 flowers → monkey, shoes → sheep",
+    "examples": [
+      "Hostel tiffin chura liya",
+      "Mess se masala uthaya"
+    ]
   },
   {
     "id": "rob-travellers",
@@ -1370,7 +1646,11 @@
     ],
     "severity": "yellow",
     "why": "Highway robbers ride toward goat-hood (ch05:15). Rasta-lutera.",
-    "scholar_note": "ch05:15 → goat in a butcher's house"
+    "scholar_note": "ch05:15 → goat in a butcher's house",
+    "examples": [
+      "Auto wale se zyada vasula",
+      "Tourist ko galat rate lagaya"
+    ]
   },
   {
     "id": "suicide-poison",
@@ -1389,7 +1669,11 @@
     ],
     "severity": "yellow",
     "why": "Ch05:16 solemn-adjacent entry. If this feels close, talk to someone you trust.",
-    "scholar_note": "ch05:16 → black serpent"
+    "scholar_note": "ch05:16 → black serpent",
+    "examples": [
+      "Khud ko nuksan pahunchaya",
+      "Takleef chhupayi, help nahi li"
+    ]
   },
   {
     "id": "lust-unrestrained",
@@ -1408,7 +1692,11 @@
     ],
     "severity": "yellow",
     "why": "The unrestrained ride hot toward hell (ch05:16). Thanda karo.",
-    "scholar_note": "ch05:16 → elephant; ch05:31 lustful → horse; unnatural vice → village pig"
+    "scholar_note": "ch05:16 → elephant; ch05:31 lustful → horse; unnatural vice → village pig",
+    "examples": [
+      "Har jagah gandi nazar rakhi",
+      "Niyat bigad ke taakte rahe"
+    ]
   },
   {
     "id": "skip-prayers",
@@ -1429,7 +1717,11 @@
     ],
     "severity": "green",
     "why": "Skipped prayers echo on the great path (ch05:18-20). Thoda jap kar lo.",
-    "scholar_note": "ch05:18 no gayatri → crane; ch05:19 unfit priest → hog; ch05:20 dunce → bull; ch05:32 hired priest → dog"
+    "scholar_note": "ch05:18 no gayatri → crane; ch05:19 unfit priest → hog; ch05:20 dunce → bull; ch05:32 hired priest → dog",
+    "examples": [
+      "Sandhya-vandan skip kiya",
+      "Puja ke paise se movie dekhi"
+    ]
   },
   {
     "id": "nag-inlaws",
@@ -1447,7 +1739,11 @@
     ],
     "severity": "yellow",
     "why": "Ch05:26 joke entry (user-kept). Saas-bahu serial adjourned.",
-    "scholar_note": "ch05:26 → leech"
+    "scholar_note": "ch05:26 → leech",
+    "examples": [
+      "Saas se roz taana-maari",
+      "Sasural me hungama kiya"
+    ]
   },
   {
     "id": "scold-husband",
@@ -1465,7 +1761,11 @@
     ],
     "severity": "yellow",
     "why": "Ch05:26 joke entry (user-kept). Quarrels echo in the dark.",
-    "scholar_note": "ch05:26 → louse"
+    "scholar_note": "ch05:26 → louse",
+    "examples": [
+      "Partner pe chillaya",
+      "Ghar me roz hungama kiya"
+    ]
   },
   {
     "id": "leave-husband-run",
@@ -1483,7 +1783,11 @@
     ],
     "severity": "yellow",
     "why": "Ch05:27 joke entry (user-kept). Warning-gated.",
-    "scholar_note": "ch05:27 → flying-fox / house-lizard"
+    "scholar_note": "ch05:27 → flying-fox / house-lizard",
+    "examples": [
+      "Shaadi tod naya rishta pakda",
+      "Zimmedari chhod bhaag gaye"
+    ]
   },
   {
     "id": "incest-kin",
@@ -1501,7 +1805,11 @@
     ],
     "severity": "yellow",
     "why": "Lineage-breakers fall far (ch05:28). Warning-gated, act-focused.",
-    "scholar_note": "ch05:28 → hyena / porcupine"
+    "scholar_note": "ch05:28 → hyena / porcupine",
+    "examples": [
+      "Parivar me maryada todi",
+      "Apno se galat rishta rakha"
+    ]
   },
   {
     "id": "lust-ascetic",
@@ -1519,7 +1827,11 @@
     ],
     "severity": "yellow",
     "why": "Ch05:29 entry. Warning-gated, act-focused.",
-    "scholar_note": "ch05:29 → desert fiend"
+    "scholar_note": "ch05:29 → desert fiend",
+    "examples": [
+      "Sanyasi ko behkaya",
+      "Tapasvi pe galat nazar rakhi"
+    ]
   },
   {
     "id": "exploit-minor",
@@ -1555,7 +1867,11 @@
     ],
     "severity": "yellow",
     "why": "Friend's-wife coveters sink low (ch05:30). Yaari nibhao.",
-    "scholar_note": "ch05:30 → donkey"
+    "scholar_note": "ch05:30 → donkey",
+    "examples": [
+      "Yaar ke ghar nazar rakhi",
+      "Dost ke rishte me daraar dali"
+    ]
   },
   {
     "id": "kick-cow",
@@ -1573,7 +1889,11 @@
     ],
     "severity": "yellow",
     "why": "Foot-strikers of cows and elders limp down (ch05:9). Pair sambhal ke.",
-    "scholar_note": "ch05:9 → lame and deformed"
+    "scholar_note": "ch05:9 → lame and deformed",
+    "examples": [
+      "Gau ko laat maari",
+      "Buzurg ko dhakka diya"
+    ]
   },
   {
     "id": "seize-gifted-land",
@@ -1591,7 +1911,11 @@
     ],
     "severity": "yellow",
     "why": "Land-grabbers of gifted plots worm down (ch05:45). Zameen = zimmedari.",
-    "scholar_note": "ch05:45 60,000 years as a worm"
+    "scholar_note": "ch05:45 60,000 years as a worm",
+    "examples": [
+      "Mandir ki zameen daba li",
+      "Daan plot pe kabza kiya"
+    ]
   },
   {
     "id": "rob-entrusted-land",
@@ -1610,6 +1934,10 @@
     ],
     "severity": "yellow",
     "why": "Robbers of entrusted land fall with families (ch05:47). Amanat-khor.",
-    "scholar_note": "ch05:47 → lame dog; ch05:48 → ape/dog/monkey"
+    "scholar_note": "ch05:47 → lame dog; ch05:48 → ape/dog/monkey",
+    "examples": [
+      "Bharose ki zameen bech khayi",
+      "Rakhi property hadap li"
+    ]
   }
 ]

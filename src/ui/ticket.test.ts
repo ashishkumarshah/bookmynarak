@@ -76,5 +76,10 @@ describe('ticket', () => {
     // #9 copy/share + QR hooks
     expect(app().querySelector('.bmn-qr-art')).not.toBeNull();
     expect(app().textContent).toMatch(/Copy link/);
+    // everyday examples replace scholarly why
+    expect(app().querySelector('.bmn-examples')).not.toBeNull();
+    expect(app().querySelector('.bmn-why')).toBeNull();
+    expect(app().textContent).toMatch(/e\.g\./);
+    expect(app().textContent).not.toMatch(/Pay up before the noose/);
   });
 });
