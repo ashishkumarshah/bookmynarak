@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>BookMyNarak — redirecting…</title>
+    <script>
+      // GitHub Pages SPA hack: preserve ?d= / #d= / ?demo= across the 404.
+      // 404.html is served for unknown paths (e.g. /t/<payload> if ever used).
+      // For the default single-page setup (?d= on /), this file is a safety net:
+      // it forwards search+hash to the app root under BASE_URL.
+      (function () {
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+        // Derive repo base: '/bookmynarak/' on project pages, '/' on custom domain.
+        var parts = window.location.pathname.split('/').filter(Boolean);
+        var base = '/';
+        if (parts.length > 0 && parts[0] !== 'index.html') {
+          // Heuristic: first segment is the repo name on *.github.io project pages.
+          if (/\.github\.io$/.test(window.location.hostname)) base = '/' + parts[0] + '/';
+        }
+        window.location.replace(base + search + hash);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to BookMyNarak…</p>
+  </body>
+</html>
