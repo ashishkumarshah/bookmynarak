@@ -1,6 +1,14 @@
-/* Design tokens — the ONLY file a reskin must touch (plus components in src/ui/).
-   Reskin rule: edit values here, never touch src/core or src/qr. See CONTRIBUTING (E1). */
+/* ==========================================================================
+   BookMyNarak redesign kit — the ONLY file a reskin must touch
+   (plus components in src/ui/). Never touch src/core or src/qr.
+   See CONTRIBUTING.md "Reskin in 2 hours". Slots:
+     Header        → src/ui/landing.ts h1 + ticket h1
+     Questionnaire → src/ui/quiz.ts section label.card rows + pager + sticky bar
+     Ticket        → src/ui/ticket.ts .card hell cards + details gore-gate
+     QRBox         → src/qr/render.ts output div (styled here, logic untouched)
+   ========================================================================== */
 :root {
+  /* palette */
   --bg: #0f0a1e;
   --bg-card: #1a1230;
   --ink: #f5efe0;
@@ -11,7 +19,21 @@
   --green: #48bb78;
   --yellow: #ecc94b;
   --red: #fc8181;
+
+  /* shape + type */
   --radius: 14px;
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --maxw: 560px;
+
+  /* spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+
+  /* slots (override per surface without touching components) */
+  --slot-header-size: 2rem;
+  --slot-card-bg: var(--bg-card);
+  --slot-cta-bg: var(--accent);
+  --slot-qr-size: 240px;
 }
