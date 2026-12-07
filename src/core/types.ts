@@ -20,9 +20,9 @@ export interface Hell {
 export interface Sin {
   id: string;
   canon: string;
-  /** Quiz question; "" for red solemn. */
+  /** Quiz question; "" for red scholarly (inline, no jokes — canon + why quoted as-is). */
   playful_en: string;
-  /** ≤60ch Hinglish; "" for red solemn. */
+  /** ≤60ch Hinglish; "" for red scholarly. */
   playful_hinglish: string;
   verses: string[];
   /** ≥1 hell id, must exist in hells.json. */
@@ -31,7 +31,7 @@ export interface Sin {
   severity: Severity;
   /** ≤140 chars. */
   why: string;
-  /** 1–2 everyday Hinglish examples; shown in quiz + ticket instead of scholarly why. Red solemn never has these. */
+  /** 1–2 everyday Hinglish examples; shown in quiz + ticket instead of scholarly why. Red scholarly never has these. */
   examples?: string[];
   /** ch05 rebirth note; never ticket output in MVP. */
   scholar_note?: string;

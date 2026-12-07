@@ -12,7 +12,6 @@ Satire of your own petty acts — never of victims, the disabled, or gods.
 | "Gift deke wapas le liya? Vaitarani me dubki pakki 🌊" | Caste slurs, varna mockery, or endorsing caste hierarchy |
 | Dark-but-kind: "Jhoothi gawahi — silk-cotton tree pe beating (ch04:28)" | Mocking Yama / the Vedas / the Purana itself |
 | Plain scholarly for red: "Slaying of a cow — Way of Yama (ch04:5)" | `lol`, slang, or memes on grave entries |
-
 **Rule of punch:** the joke target is *your petty act* (the reader's everyday
 paap). Never the victim, never a disabled person, never a god.
 
@@ -24,11 +23,10 @@ paap). Never the victim, never a disabled person, never a god.
   quiz. Includes: Vaitarani-fall sins, ch05:26-27 (user-kept joke entries),
   ch05:3-11 (dark entries — each carries the stigma disclaimer: *"joke targets
   the act, never the person"*).
-- **Red — solemn, Explorer 2nd-tap only.** ch04:5 grave cluster (Brahmin-slaying,
+- **Red — scholarly, inline with the rest.** ch04:5 grave cluster (Brahmin-slaying,
   intoxicants, cow-killing, infanticide, murder of women, embryo-killing,
   secret sins). Plain canon + scholarly `why`, **no `playful_*`**, no slang, no
-  `lol`. Never in the default quiz joke card, never in share images. Lives behind
-  an explicit opt-in: *"Show grave scriptural entries (no jokes, scholarly)"*.
+  `lol`. Quoting the book is not blasphemy — no separate gate, no hiding.
 
 Validator enforces: red ⇒ `playful_en == ""` **and** `playful_hinglish == ""`
 **and** `tags` includes `gambhir`.

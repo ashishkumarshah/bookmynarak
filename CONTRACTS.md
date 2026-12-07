@@ -41,8 +41,8 @@ into single `sampratapana` + footnote in `data/hells.json`. Vaitarani is hell #2
 {
   "id": "steal-grain",                // stable kebab, frozen once shipped
   "canon": "steals grain",            // plain-English canon (scripture-near)
-  "playful_en": "Stole grain?",       // quiz question; "" for red solemn
-  "playful_hinglish": "Anaaj churaya?", // ≤60ch Hinglish; "" for red solemn
+  "playful_en": "Stole grain?",       // quiz question; "" for red scholarly (inline, no jokes)
+  "playful_hinglish": "Anaaj churaya?", // ≤60ch Hinglish; "" for red scholarly
   "verses": ["ch04:11"],              // ≥1 resolvable ref
   "hells": ["tamisra"],               // ≥1, many-to-many, must exist in hells.json
   "tags": ["paisa"],                  // ≥1 light nav tag (§1.4)
@@ -54,8 +54,9 @@ into single `sampratapana` + footnote in `data/hells.json`. Vaitarani is hell #2
 
 Rules:
 
-- `severity: red` ⇒ `playful_en` + `playful_hinglish` MUST be `""` (solemn as-is,
-  ch04:5 cluster). Validator enforces. Red renders only in Explorer 2nd-tap.
+- `severity: red` ⇒ `playful_en` + `playful_hinglish` MUST be `""` (scholarly,
+  quoting the book as-is — no jokes). Validator enforces. Red renders inline
+  with the rest (canon + `why` + verses), never joked.
 - `severity: yellow` ⇒ renders with ⚠️ gate. Joke targets *your petty act*,
   never victim/disabled/god (see `COPY.md` B4).
 - `scholar_note` (ch05 rebirth animal/disease) is **never ticket output** in MVP
@@ -70,7 +71,7 @@ Hindi toggle — all V2. Ticket shows **hells + why only**.
 ### 1.4 Tags (light nav only, B3 audits)
 
 `paisa` (money), `khana` (food), `dost` (friends/family), `kaam` (work/cheating),
-`bakwaas` (gossip/laziness), `gambhir` (grave/solemn — red only, 1:1 with red).
+`bakwaas` (gossip/laziness), `gambhir` (grave/scholarly — red only, 1:1 with red).
 
 Tags drive search/filter chips in D1. Nothing hidden: all sins coverable.
 

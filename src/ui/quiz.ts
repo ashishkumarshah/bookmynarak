@@ -114,31 +114,6 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
   const pager = el('div', '', 'bmn-pager');
   root.append(pager);
 
-  // Grave explorer (Red solemn, 2nd tap only)
-  const reds = deck.sins.filter((s) => s.severity === 'red');
-  const explorer = document.createElement('details');
-  const summary = document.createElement('summary');
-  summary.textContent = `Grave scriptural entries — no jokes, scholarly (${reds.length})`;
-  explorer.append(summary);
-  explorer.append(
-    el('p', 'Solemn as-is from the Garuda Purana. Shown only on explicit opt-in, never joked.', 'muted'),
-  );
-  for (const s of reds) {
-    const row = el('label', '', 'card');
-    const box = document.createElement('input');
-    box.type = 'checkbox';
-    box.checked = selected.has(s.id);
-    box.setAttribute('aria-label', s.canon);
-    box.addEventListener('change', () => {
-      toggle(s.id, box.checked);
-    });
-    row.append(box);
-    const txt = el('span', `${s.canon} — ${s.why} [${s.verses.join(', ')}]`);
-    row.append(txt);
-    explorer.append(row);
-  }
-  root.append(explorer);
-
   // Sticky bottom bar
   const bar = el('div', '', 'card bmn-bar');
   bar.style.position = 'sticky';
@@ -188,10 +163,9 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
 
   function visible(): Sin[] {
     return deck.sins.filter((s) => {
-      if (s.severity === 'red') return false;
       if (activeTag && !s.tags.includes(activeTag)) return false;
       if (query) {
-        const hay = `${s.canon} ${s.playful_en} ${s.playful_hinglish} ${(s.examples ?? []).join(' ')}`.toLowerCase();
+        const hay = `${s.canon} ${s.playful_en} ${s.playful_hinglish} ${(s.examples ?? []).join(' ')} ${s.why} ${s.verses.join(' ')}`.toLowerCase();
         if (!hay.includes(query)) return false;
       }
       return true;
@@ -230,18 +204,24 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
       box.setAttribute('aria-label', `Question ${n} of ${items.length}: ${s.canon}`);
       box.addEventListener('change', () => toggle(s.id, box.checked));
       row.append(box);
-      const q = s.playful_hinglish || s.playful_en || s.canon;
-      const warn = s.severity === 'yellow' ? '⚠️ ' : '';
-      row.append(el('span', `${warn}${q}`));
-      if (s.examples?.length) {
-        const exList = document.createElement('ul');
-        exList.className = 'bmn-examples muted';
-        for (const ex of s.examples.slice(0, 2)) {
-          const li = document.createElement('li');
-          li.textContent = `e.g. ${ex}`;
-          exList.append(li);
+      if (s.severity === 'red') {
+        // Grave scriptural entries — scholarly inline, no jokes. Just quoting the book.
+        row.append(el('span', `${s.canon} [${s.verses.join(', ')}]`));
+        row.append(el('p', s.why, 'muted'));
+      } else {
+        const q = s.playful_hinglish || s.playful_en || s.canon;
+        const warn = s.severity === 'yellow' ? '⚠️ ' : '';
+        row.append(el('span', `${warn}${q}`));
+        if (s.examples?.length) {
+          const exList = document.createElement('ul');
+          exList.className = 'bmn-examples muted';
+          for (const ex of s.examples.slice(0, 2)) {
+            const li = document.createElement('li');
+            li.textContent = `e.g. ${ex}`;
+            exList.append(li);
+          }
+          row.append(exList);
         }
-        row.append(exList);
       }
       listSec.append(row);
     });

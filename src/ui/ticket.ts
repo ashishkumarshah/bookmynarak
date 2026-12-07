@@ -122,7 +122,7 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
     if (rest.length > 2) {
       const more = document.createElement('details');
       const sum = document.createElement('summary');
-      sum.textContent = `Aur ${rest.length - 2} narak dekho — Saza + kyun (gore 🔞)`;
+      sum.textContent = `Aur ${rest.length - 2} narak dekho — Punishment (gore 🔞)`;
       more.append(sum);
       for (const h of rest.slice(2)) more.append(hellCard(h, byId, false));
       root.append(more);
@@ -190,10 +190,10 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
     }
     const gate = document.createElement('details');
     const sum = document.createElement('summary');
-    sum.textContent = 'Saza + kyun dekho (gore 🔞)';
+    sum.textContent = 'Punishment (gore 🔞)';
     gate.open = expanded;
     gate.append(sum);
-    gate.append(el('p', `Saza: ${h.punishment_en}.`));
+    gate.append(el('p', `Punishment: ${h.punishment_en}.`));
     gate.append(el('p', `Muddat: ${h.duration} (scriptural, vague).`, 'muted'));
     for (const sid of h.matchedSinIds) {
       const s = sinsById.get(sid);

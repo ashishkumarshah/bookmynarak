@@ -54,17 +54,17 @@ describe('quiz', () => {
     expect(app().textContent).toMatch(/1 paap →/);
   });
 
-  it('search narrows; red solemn stays in explorer only', async () => {
+  it('search narrows; grave entries render inline, no separate explorer', async () => {
     await renderQuiz(app());
+    // grave scriptural entries are combined with the rest — scholarly inline, no jokes
+    expect(app().querySelector('details')).toBeNull();
+    expect(app().textContent).toMatch(/slays a Brahmin/);
+    expect(app().textContent).toMatch(/Solemn entry/);
     const search = app().querySelector('input[type="search"]') as HTMLInputElement;
     search.value = 'jhooth';
     search.dispatchEvent(new Event('input', { bubbles: true }));
     const cards = app().querySelectorAll('section label.card');
     expect(cards.length).toBeGreaterThan(0);
     expect(cards.length).toBeLessThanOrEqual(15);
-    // default list never shows red solemn entries
-    expect(app().querySelector('section')?.textContent).not.toMatch(/Solemn entry/);
-    // explorer holds them behind opt-in
-    expect(app().querySelector('details')?.textContent).toMatch(/Grave scriptural entries/);
   });
 });

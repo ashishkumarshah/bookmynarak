@@ -38,7 +38,7 @@ virtuous women (`covet-king-wife`, `abduct-wife`, `slander-virtuous`, v24).
 - Dropped: ch05:23 "speaks ill of caste and order" (caste-meta) and ch05:31
   Shudra-consort clause (caste-framed) — same principle as ch04 file-lines 45-49;
   full text stays in `GarudaPurana/ch05.md`.
-- `exploit-minor` (ch05:29, adult with immature girl) is **red solemn** (Explorer-only,
+- `exploit-minor` (ch05:29, adult with immature girl) is **red scholarly** (inline,
   no jokes) — extending the ch04:5 grave principle to child sexual abuse per the
   victim-rule in COPY.md.
 - Every hell has ≥1 sin (`npm run validate:data` enforces at deck ≥60 sins).

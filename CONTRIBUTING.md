@@ -30,7 +30,7 @@ Slots (`tokens.css`): `Header`, `Questionnaire`, `Ticket`, `QRBox` — override 
 
 ## Content rules (COPY.md is law)
 
-- Green fun allowed / Yellow ⚠️-gated / Red solemn Explorer-only. Red entries
+- Green fun allowed / Yellow ⚠️-gated / Red scholarly inline. Red entries
   must keep `playful_*` empty (validator enforces).
 - Joke target = *your petty act*, never victim/disabled/god.
 - `why` ≤ 140ch, `playful_hinglish` ≤ 60ch, every entry needs `verses[]`.
