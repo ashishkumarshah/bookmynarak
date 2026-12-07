@@ -21,9 +21,9 @@ export function renderLanding(root: HTMLElement): void {
   steps.append(el('h2', 'Kaise kaam karta hai?'));
   const ol = document.createElement('ol');
   for (const s of [
-    '1. Apne everyday paap tick karo (90 paap, 2 min)',
-    '2. Narak ticket + QR pao — kaunsa narak, kyun, kitni muddat',
-    '3. QR share karo — scanner seedha ticket kholega, no app needed',
+    'Apne everyday paap tick karo (90 paap, 2 min)',
+    'Narak ticket + QR pao — kaunsa narak, kyun, kitni muddat',
+    'QR share karo — scanner seedha ticket kholega, no app needed',
   ]) {
     const li = document.createElement('li');
     li.textContent = s;
@@ -40,7 +40,6 @@ export function renderLanding(root: HTMLElement): void {
   start.append(startBtn);
   const demo = document.createElement('a');
   demo.href = `${base}?demo=1`;
-  demo.style.marginLeft = '8px';
   const demoBtn = document.createElement('button');
   demoBtn.textContent = 'View demo ticket 🎫';
   demo.append(demoBtn);

@@ -1,7 +1,7 @@
 import { buildTicket } from '../core/engine';
 import type { Hell, Sin } from '../core/types';
 
-const PAGE_SIZE = 7;
+const PAGE_SIZE = 15;
 const STORE_KEY = 'bmn:selected:v1';
 const NAV_TAGS = [
   { id: 'paisa', label: '💰 Paisa' },
@@ -56,7 +56,7 @@ function el<K extends keyof HTMLElementTagNameMap>(
 /** Mount the questionnaire. All strings from data — no hard-coded sins. */
 export async function renderQuiz(root: HTMLElement): Promise<void> {
   root.textContent = '';
-  root.append(el('p', 'Paap load ho rahe hain…', 'muted'));
+  root.append(el('p', 'Paap load ho rahe hain…', 'muted bmn-loading'));
 
   const deck = await loadDeck();
   const ctx = { hells: deck.hells, sins: deck.sins };
@@ -86,7 +86,7 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
     renderList();
   });
   controls.append(search);
-  const chips = el('div');
+  const chips = el('div', '', 'bmn-chips');
   const mkChip = (id: string | null, label: string) => {
     const b = document.createElement('button');
     b.type = 'button';
@@ -106,12 +106,12 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
   controls.append(chips);
   root.append(controls);
 
-  const listSec = el('section');
-  listSec.setAttribute('aria-live', 'off');
+  const listSec = el('section', '', 'bmn-list');
+  listSec.setAttribute('aria-live', 'polite');
   root.append(listSec);
 
   // Pager
-  const pager = el('div');
+  const pager = el('div', '', 'bmn-pager');
   root.append(pager);
 
   // Grave explorer (Red solemn, 2nd tap only)
@@ -140,7 +140,7 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
   root.append(explorer);
 
   // Sticky bottom bar
-  const bar = el('div', '', 'card');
+  const bar = el('div', '', 'card bmn-bar');
   bar.style.position = 'sticky';
   bar.style.bottom = '8px';
   const count = el('p', '', '');
@@ -206,9 +206,17 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
     page = Math.min(page, pages - 1);
     const slice = items.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE);
 
+    const progWrap = el('div', '', 'bmn-progress-wrap');
     const prog = el('p', `Paap ${items.length === 0 ? 0 : page * PAGE_SIZE + 1}–${page * PAGE_SIZE + slice.length} of ${items.length}`, 'muted');
     prog.id = 'bmn-progress';
-    listSec.append(prog);
+    prog.setAttribute('aria-live', 'polite');
+    progWrap.append(prog);
+    const bar = document.createElement('progress');
+    bar.max = Math.max(1, items.length);
+    bar.value = page * PAGE_SIZE + slice.length;
+    bar.setAttribute('aria-label', `Progress: ${prog.textContent}`);
+    progWrap.append(bar);
+    listSec.append(progWrap);
 
     if (slice.length === 0) {
       listSec.append(el('p', 'Koi paap nahi mila — search badlo ya filter hatao.', 'muted'));
@@ -225,7 +233,7 @@ export async function renderQuiz(root: HTMLElement): Promise<void> {
       const q = s.playful_hinglish || s.playful_en || s.canon;
       const warn = s.severity === 'yellow' ? '⚠️ ' : '';
       row.append(el('span', `${warn}${q}`));
-      const why = el('div', s.why, 'muted');
+      const why = el('div', s.why, 'bmn-why');
       row.append(why);
       listSec.append(row);
     });

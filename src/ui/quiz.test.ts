@@ -14,13 +14,22 @@ function app(): HTMLElement {
 }
 
 describe('quiz', () => {
-  it('renders 7-per-page, progress, and sticky bar from data (no hard-coded sins)', async () => {
+  it('renders 15-per-page, progress, and sticky bar from data (no hard-coded sins)', async () => {
     await renderQuiz(app());
     const cards = app().querySelectorAll('section label.card');
-    expect(cards.length).toBe(7);
+    expect(cards.length).toBe(15);
     expect(app().textContent).toMatch(/Paap \d+–\d+ of \d+/);
     expect(app().textContent).toMatch(/0 paap → Swarga Waiting List/);
     expect(app().textContent).toMatch(/2 min me apna Narak PNR/);
+    // #7 progress + polite live region
+    expect(app().querySelector('progress')).not.toBeNull();
+    expect(app().querySelector('#bmn-progress')?.getAttribute('aria-live')).toBe('polite');
+    expect(app().querySelector('section.bmn-list')?.getAttribute('aria-live')).toBe('polite');
+    // #4 chips layout hook + #5 sticky hook
+    expect(app().querySelector('.bmn-chips')).not.toBeNull();
+    expect(app().querySelector('.bmn-bar')).not.toBeNull();
+    // #11 why uses normal ink class
+    expect(app().querySelector('section label.card .bmn-why')).not.toBeNull();
   });
 
   it('checking a sin updates the live count via engine', async () => {
@@ -49,7 +58,7 @@ describe('quiz', () => {
     search.dispatchEvent(new Event('input', { bubbles: true }));
     const cards = app().querySelectorAll('section label.card');
     expect(cards.length).toBeGreaterThan(0);
-    expect(cards.length).toBeLessThanOrEqual(7);
+    expect(cards.length).toBeLessThanOrEqual(15);
     // default list never shows red solemn entries
     expect(app().querySelector('section')?.textContent).not.toMatch(/Solemn entry/);
     // explorer holds them behind opt-in

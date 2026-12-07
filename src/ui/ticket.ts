@@ -61,12 +61,27 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
             : 'Ye link samajh nahi aaya (galat ya adhoora QR). Naya ticket banao 👇',
         ),
       );
+      root.append(
+        el(
+          'p',
+          'Hint: QR smudged ho, screenshot purana ho, ya link aadha copy hua ho — to naya ticket banao. Pura link hi scan/share karo.',
+          'muted',
+        ),
+      );
+      const nav = el('div', '', 'card no-print bmn-pager');
+      const back = document.createElement('a');
+      back.href = `${import.meta.env.BASE_URL}`;
+      const backBtn = document.createElement('button');
+      backBtn.textContent = '← Back to home';
+      back.append(backBtn);
+      nav.append(back);
       const cta = document.createElement('a');
       cta.href = `${import.meta.env.BASE_URL}?quiz=1`;
       const btn = document.createElement('button');
       btn.textContent = 'Make my own ticket 🔥';
       cta.append(btn);
-      root.append(cta);
+      nav.append(cta);
+      root.append(nav);
       root.append(
         el('p', 'Satire inspired by Garuda Purana (1911). Not religious advice.', 'muted'),
       );
@@ -99,7 +114,7 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
 
   const [headline, ...rest] = ticket.hells;
   root.append(el('h2', `Headline Narak: ${headline.name_sa} (${headline.count} paap)`));
-  root.append(hellCard(headline, byId, true));
+  root.append(hellCard(headline, byId, true, true));
   if (rest.length > 0) {
     root.append(el('h2', `Supporting Narak (${rest.length})`));
     const shown = rest.slice(0, 2);
@@ -107,7 +122,7 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
     if (rest.length > 2) {
       const more = document.createElement('details');
       const sum = document.createElement('summary');
-      sum.textContent = `Aur ${rest.length - 2} narak dekho`;
+      sum.textContent = `Aur ${rest.length - 2} narak dekho — Saza + kyun (gore 🔞)`;
       more.append(sum);
       for (const h of rest.slice(2)) more.append(hellCard(h, byId, false));
       root.append(more);
@@ -115,9 +130,9 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
   }
 
   // QR (lazy — ticket-only chunk)
-  const qrBox = el('div', '', 'card');
+  const qrBox = el('div', '', 'card bmn-qr-box');
   qrBox.append(el('h2', 'Share karo, darao 😈'));
-  const qrEl = el('div');
+  const qrEl = el('div', '', 'bmn-qr-art');
   qrBox.append(qrEl);
   const linkP = el('p', '', 'muted');
   const link = document.createElement('a');
@@ -125,6 +140,37 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
   link.textContent = window.location.href.slice(0, 80) + (window.location.href.length > 80 ? '…' : '');
   linkP.append(link);
   qrBox.append(linkP);
+  const shareRow = el('div', '', 'bmn-share-row no-print');
+  const copyBtn = document.createElement('button');
+  copyBtn.type = 'button';
+  copyBtn.textContent = 'Copy link 🔗';
+  copyBtn.addEventListener('click', async () => {
+    const url = window.location.href;
+    try {
+      await navigator.clipboard.writeText(url);
+      copyBtn.textContent = 'Copied ✓';
+    } catch {
+      // clipboard blocked — select the link text as fallback
+      const range = document.createRange();
+      range.selectNodeContents(linkP);
+      const sel = window.getSelection();
+      sel?.removeAllRanges();
+      sel?.addRange(range);
+      copyBtn.textContent = 'Select karke copy karo';
+    }
+  });
+  shareRow.append(copyBtn);
+  if ('share' in navigator) {
+    const shareBtn = document.createElement('button');
+    shareBtn.type = 'button';
+    shareBtn.textContent = 'Share… 📤';
+    shareBtn.addEventListener('click', () => {
+      const nav = navigator as Navigator & { share: (d: { title: string; url: string }) => Promise<void> };
+      void nav.share({ title: 'BookMyNarak ticket', url: window.location.href }).catch(() => undefined);
+    });
+    shareRow.append(shareBtn);
+  }
+  qrBox.append(shareRow);
   root.append(qrBox);
   try {
     const { render } = await import('../qr/render');
@@ -136,13 +182,15 @@ export async function renderTicket(root: HTMLElement, param: string): Promise<vo
   root.append(makeCta());
   root.append(makeDisclaimer());
 
-  function hellCard(h: TicketHell, sinsById: Map<string, Sin>, expanded: boolean): HTMLElement {
+  function hellCard(h: TicketHell, sinsById: Map<string, Sin>, expanded: boolean, hideTitle = false): HTMLElement {
     const card = el('div', '', 'card');
-    const title = h.isRiver ? `${h.name_sa} 🌊 (Vaitarani river — foremost among hells)` : h.name_sa;
-    card.append(el('h3', `${title} — ${h.count} paap`));
+    if (!hideTitle) {
+      const title = h.isRiver ? `${h.name_sa} 🌊 (Vaitarani river — foremost among hells)` : h.name_sa;
+      card.append(el('h3', `${title} — ${h.count} paap`));
+    }
     const gate = document.createElement('details');
     const sum = document.createElement('summary');
-    sum.textContent = expanded ? 'Torment details (gore 🔞)' : 'Torment + kyun? (gore 🔞)';
+    sum.textContent = 'Saza + kyun dekho (gore 🔞)';
     gate.open = expanded;
     gate.append(sum);
     gate.append(el('p', `Saza: ${h.punishment_en}.`));

@@ -45,6 +45,9 @@ describe('ticket', () => {
     await renderTicket(app(), 'garbage!!!');
     expect(app().textContent).toMatch(/Ticket fat gaya/);
     expect(app().querySelector('a[href]')).not.toBeNull();
+    // #15 back + hint dead-end
+    expect(app().textContent).toMatch(/Back to home/);
+    expect(app().textContent).toMatch(/Hint:/);
   });
 
   it('unknown version ⇒ friendly error', async () => {
@@ -63,5 +66,15 @@ describe('ticket', () => {
     await renderTicket(app(), 'demo');
     expect(app().textContent).toMatch(/YAMA-V1-[0-9A-V]{4}/);
     expect(app().querySelector('svg')).not.toBeNull();
+    // #8 single headline (H2 only, no duplicate H3 for headline card)
+    const h2s = [...app().querySelectorAll('h2')].map((h) => h.textContent ?? '');
+    expect(h2s.filter((t) => t.startsWith('Headline Narak')).length).toBe(1);
+    // #10 unified torment disclosure
+    const sums = [...app().querySelectorAll('summary')].map((s) => s.textContent ?? '');
+    expect(sums.filter((t) => t.includes('Saza + kyun dekho')).length).toBeGreaterThan(0);
+    expect(sums.join('|')).not.toMatch(/Torment details/);
+    // #9 copy/share + QR hooks
+    expect(app().querySelector('.bmn-qr-art')).not.toBeNull();
+    expect(app().textContent).toMatch(/Copy link/);
   });
 });

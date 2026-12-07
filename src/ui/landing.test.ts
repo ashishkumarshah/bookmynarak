@@ -14,5 +14,12 @@ describe('landing', () => {
     expect(app.querySelector('a[href*="?demo=1"]')).not.toBeNull();
     expect(text).toMatch(/Not religious advice/);
     expect(text).toMatch(/Nothing leaves your phone/);
+    // #2 no hard-coded double numbering inside <ol>
+    const items = [...app.querySelectorAll('ol li')].map((li) => li.textContent ?? '');
+    expect(items.length).toBe(3);
+    for (const t of items) expect(t).not.toMatch(/^[123]\.\s/);
+    // #6 no inline margin hack on demo CTA
+    const demo = app.querySelector('a[href*="?demo=1"]') as HTMLAnchorElement;
+    expect(demo.style.marginLeft).toBe('');
   });
 });
