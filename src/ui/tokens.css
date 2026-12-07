@@ -1,0 +1,17 @@
+/* Design tokens — the ONLY file a reskin must touch (plus components in src/ui/).
+   Reskin rule: edit values here, never touch src/core or src/qr. See CONTRIBUTING (E1). */
+:root {
+  --bg: #0f0a1e;
+  --bg-card: #1a1230;
+  --ink: #f5efe0;
+  --muted: #b8aed0;
+  --accent: #e53e3e;
+  --accent-2: #f6ad55;
+  --gold: #fbd38d;
+  --green: #48bb78;
+  --yellow: #ecc94b;
+  --red: #fc8181;
+  --radius: 14px;
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --maxw: 560px;
+}
